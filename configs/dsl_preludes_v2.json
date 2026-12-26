@@ -1,0 +1,45 @@
+{
+  "_about": "dsl-v2 preludes. A program with \"extends\": NAME starts from these. minigrid_core is the shared MiniGrid mechanics (turn, move, pick up, drop, toggle doors and boxes, goal, lava, time limit), written from minigrid_env.py. It is the DSL counterpart of the rule baseline's object library (codewm_rl/rule_regress.py).",
+  "minigrid_core": {
+    "let": {
+      "fx": "x + [1, 0, -1, 0][dir]",
+      "fy": "y + [0, 1, 0, -1][dir]",
+      "fc": "grid[fy][fx] if 0 <= fy < len(grid) and 0 <= fx < len(grid[0]) else '#'",
+      "fo": "at(objects, fx, fy)",
+      "ft": "get(fo, 't', 'none')",
+      "fcol": "get(fo, 'c', 'none')",
+      "ct": "part(carrying, '_', 0)",
+      "ccol": "part(carrying, '_', 1)",
+      "moved": "a == 2 and fc in '.GLd'",
+      "picked": "a == 3 and carrying == 'none' and fc in 'KBO'",
+      "dropped": "a == 4 and carrying != 'none' and fc == '.'",
+      "unlocked": "a == 5 and fc == 'X' and ct == 'key' and ccol == fcol",
+      "opened": "a == 5 and fc == 'D'",
+      "closed": "a == 5 and fc == 'd'",
+      "unboxed": "a == 5 and fc == 'O'",
+      "rew": "1 - 0.9 * ((step + 1) / max_steps)",
+      "timeout": "step + 1 >= max_steps"
+    },
+    "next": {
+      "dir": [{"if": "a == 0", "then": "(dir - 1) % 4"}, {"if": "a == 1", "then": "(dir + 1) % 4"}],
+      "x": [{"if": "moved", "then": "fx"}],
+      "y": [{"if": "moved", "then": "fy"}],
+      "carrying": [{"if": "picked", "then": "ft + '_' + fcol"}, {"if": "dropped", "then": "'none'"}],
+      "grid": [
+        {"if": "picked or unboxed", "then": "setcell(grid, fx, fy, '.')"},
+        {"if": "dropped", "then": "setcell(grid, fx, fy, 'K' if ct == 'key' else ('B' if ct == 'ball' else 'O'))"},
+        {"if": "unlocked or opened", "then": "setcell(grid, fx, fy, 'd')"},
+        {"if": "closed", "then": "setcell(grid, fx, fy, 'D')"}
+      ],
+      "objects": [
+        {"if": "picked or unboxed", "then": "without(objects, fx, fy)"},
+        {"if": "dropped", "then": "with_obj(objects, ct, ccol, fx, fy)"},
+        {"if": "unlocked or opened", "then": "restate(objects, fx, fy, 'open')"},
+        {"if": "closed", "then": "restate(objects, fx, fy, 'closed')"}
+      ],
+      "step": "step + 1"
+    },
+    "reward": [{"if": "a == 2 and fc == 'G'", "then": "rew"}],
+    "done": "(a == 2 and fc in 'GL') or timeout"
+  }
+}

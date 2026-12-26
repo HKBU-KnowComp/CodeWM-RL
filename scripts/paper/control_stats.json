@@ -1,0 +1,3965 @@
+{
+  "test": {
+    "envs": {
+      "game:catch": {
+        "effect_s0_gifmcts": 0.7,
+        "effect_s2": 0.7,
+        "base4b_worldcoder": 0.6,
+        "macro_s0": 0.6,
+        "teacher": 0.7,
+        "grpo3_gifmcts": 0.7,
+        "macro_s1": 0.6,
+        "uniform_s0": 0.7,
+        "uniform_s1": 0.4,
+        "decoupled_s2": 0.7,
+        "sft3_gifmcts": 0.7,
+        "effect_field_s0": 0.4,
+        "uniform_s2": 0.6,
+        "macro_only_s0": 0.6,
+        "sft3_prec_opt": 0.7,
+        "base4b": 0.6,
+        "macro_s2": 0.7,
+        "decoupled_s0": 0.7,
+        "decoupled_s1": 0.7,
+        "effect_s1": 0.6,
+        "sft3": 0.6,
+        "base4b_gifmcts": 0.6,
+        "random": 0.3,
+        "effect_s0": 0.7,
+        "uniform_mean": 0.5666666666666667,
+        "macro_mean": 0.6333333333333333,
+        "effect_mean": 0.6666666666666667,
+        "decoupled_mean": 0.7
+      },
+      "game:flappy": {
+        "effect_s0_gifmcts": 0.0,
+        "effect_s2": 0.0,
+        "base4b_worldcoder": 0.1,
+        "macro_s0": 0.0,
+        "teacher": 0.1,
+        "grpo3_gifmcts": 0.0,
+        "macro_s1": 0.0,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "sft3_gifmcts": 0.0,
+        "effect_field_s0": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "base4b": 0.1,
+        "macro_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "effect_s1": 0.0,
+        "sft3": 0.0,
+        "base4b_gifmcts": 0.1,
+        "random": 0.0,
+        "effect_s0": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "game:snake": {
+        "effect_s0_gifmcts": 0.7,
+        "effect_s2": 0.0,
+        "base4b_worldcoder": 0.0,
+        "macro_s0": 0.0,
+        "teacher": 1.0,
+        "grpo3_gifmcts": 0.2,
+        "macro_s1": 0.5,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "sft3_gifmcts": 0.0,
+        "effect_field_s0": 0.0,
+        "uniform_s2": 0.5,
+        "macro_only_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "base4b": 0.6,
+        "macro_s2": 1.0,
+        "decoupled_s0": 0.7,
+        "decoupled_s1": 0.7,
+        "effect_s1": 0.7,
+        "sft3": 0.0,
+        "base4b_gifmcts": 0.0,
+        "random": 0.5,
+        "effect_s0": 0.7,
+        "uniform_mean": 0.16666666666666666,
+        "macro_mean": 0.5,
+        "effect_mean": 0.4666666666666667,
+        "decoupled_mean": 0.4666666666666667
+      },
+      "game:freeway": {
+        "effect_s0_gifmcts": 0.7,
+        "effect_s2": 0.1,
+        "base4b_worldcoder": 1.0,
+        "macro_s0": 0.0,
+        "teacher": 1.0,
+        "grpo3_gifmcts": 0.7,
+        "macro_s1": 0.0,
+        "uniform_s0": 0.6,
+        "uniform_s1": 0.5,
+        "decoupled_s2": 0.7,
+        "sft3_gifmcts": 0.1,
+        "effect_field_s0": 1.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.7,
+        "sft3_prec_opt": 0.0,
+        "base4b": 1.0,
+        "macro_s2": 0.5,
+        "decoupled_s0": 0.0,
+        "decoupled_s1": 0.1,
+        "effect_s1": 0.0,
+        "sft3": 0.0,
+        "base4b_gifmcts": 1.0,
+        "random": 0.6,
+        "effect_s0": 0.9,
+        "uniform_mean": 0.3666666666666666,
+        "macro_mean": 0.16666666666666666,
+        "effect_mean": 0.33333333333333337,
+        "decoupled_mean": 0.2666666666666667
+      },
+      "cwmb:Acrobot-v1": {
+        "effect_s0_gifmcts": 0.0,
+        "effect_s2": 0.0,
+        "base4b_worldcoder": 0.0,
+        "macro_s0": 0.0,
+        "teacher": 0.0,
+        "grpo3_gifmcts": 0.0,
+        "macro_s1": 0.0,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "sft3_gifmcts": 0.0,
+        "effect_field_s0": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "base4b": 0.0,
+        "macro_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "effect_s1": 0.0,
+        "sft3": 0.0,
+        "base4b_gifmcts": 0.0,
+        "random": 0.0,
+        "effect_s0": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "minigrid:MiniGrid-DoorKey-6x6-v0": {
+        "effect_s0_gifmcts": 0.4,
+        "effect_s2": 1.0,
+        "base4b_worldcoder": 0.0,
+        "macro_s0": 1.0,
+        "teacher": 1.0,
+        "grpo3_gifmcts": 0.4,
+        "macro_s1": 0.0,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 1.0,
+        "sft3_gifmcts": 0.0,
+        "effect_field_s0": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "sft3_prec_opt": 1.0,
+        "base4b": 0.0,
+        "macro_s2": 0.0,
+        "decoupled_s0": 0.3,
+        "decoupled_s1": 0.0,
+        "effect_s1": 0.0,
+        "sft3": 1.0,
+        "base4b_gifmcts": 0.0,
+        "random": 0.0,
+        "effect_s0": 1.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.33333333333333337,
+        "effect_mean": 0.6666666666666667,
+        "decoupled_mean": 0.4333333333333333
+      },
+      "minigrid:MiniGrid-Empty-Random-6x6-v0": {
+        "effect_s0_gifmcts": 0.0,
+        "effect_s2": 1.0,
+        "base4b_worldcoder": 1.0,
+        "macro_s0": 1.0,
+        "teacher": 1.0,
+        "grpo3_gifmcts": 1.0,
+        "macro_s1": 0.0,
+        "uniform_s0": 1.0,
+        "uniform_s1": 1.0,
+        "decoupled_s2": 1.0,
+        "sft3_gifmcts": 1.0,
+        "effect_field_s0": 1.0,
+        "uniform_s2": 1.0,
+        "macro_only_s0": 1.0,
+        "sft3_prec_opt": 1.0,
+        "base4b": 0.1,
+        "macro_s2": 1.0,
+        "decoupled_s0": 1.0,
+        "decoupled_s1": 0.0,
+        "effect_s1": 1.0,
+        "sft3": 1.0,
+        "base4b_gifmcts": 0.5,
+        "random": 0.3,
+        "effect_s0": 1.0,
+        "uniform_mean": 1.0,
+        "macro_mean": 0.6666666666666667,
+        "effect_mean": 1.0,
+        "decoupled_mean": 0.6666666666666667
+      },
+      "minigrid:MiniGrid-LavaGapS5-v0": {
+        "effect_s0_gifmcts": 1.0,
+        "effect_s2": 1.0,
+        "base4b_worldcoder": 0.0,
+        "macro_s0": 1.0,
+        "teacher": 1.0,
+        "grpo3_gifmcts": 1.0,
+        "macro_s1": 1.0,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.5,
+        "decoupled_s2": 1.0,
+        "sft3_gifmcts": 1.0,
+        "effect_field_s0": 1.0,
+        "uniform_s2": 1.0,
+        "macro_only_s0": 1.0,
+        "sft3_prec_opt": 1.0,
+        "base4b": 0.3,
+        "macro_s2": 1.0,
+        "decoupled_s0": 1.0,
+        "decoupled_s1": 1.0,
+        "effect_s1": 0.5,
+        "sft3": 1.0,
+        "base4b_gifmcts": 1.0,
+        "random": 0.0,
+        "effect_s0": 1.0,
+        "uniform_mean": 0.4999999999999999,
+        "macro_mean": 1.0,
+        "effect_mean": 0.8333333333333334,
+        "decoupled_mean": 1.0
+      },
+      "minigrid:MiniGrid-GoToObject-8x8-N2-v0": {
+        "effect_s0_gifmcts": 0.1,
+        "effect_s2": 0.0,
+        "base4b_worldcoder": 0.2,
+        "macro_s0": 0.1,
+        "teacher": 0.7,
+        "grpo3_gifmcts": 0.0,
+        "macro_s1": 0.1,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 1.0,
+        "sft3_gifmcts": 0.0,
+        "effect_field_s0": 0.0,
+        "uniform_s2": 0.1,
+        "macro_only_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "base4b": 0.0,
+        "macro_s2": 0.0,
+        "decoupled_s0": 0.9,
+        "decoupled_s1": 1.0,
+        "effect_s1": 0.0,
+        "sft3": 0.8,
+        "base4b_gifmcts": 0.0,
+        "random": 0.0,
+        "effect_s0": 0.0,
+        "uniform_mean": 0.03333333333333333,
+        "macro_mean": 0.06666666666666667,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.9666666666666666
+      },
+      "minigrid:MiniGrid-MultiRoom-N2-S4-v0": {
+        "effect_s0_gifmcts": 1.0,
+        "effect_s2": 0.0,
+        "base4b_worldcoder": 0.0,
+        "macro_s0": 1.0,
+        "teacher": 1.0,
+        "grpo3_gifmcts": 1.0,
+        "macro_s1": 0.0,
+        "uniform_s0": 1.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 1.0,
+        "sft3_gifmcts": 1.0,
+        "effect_field_s0": 1.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 1.0,
+        "sft3_prec_opt": 1.0,
+        "base4b": 0.0,
+        "macro_s2": 0.0,
+        "decoupled_s0": 1.0,
+        "decoupled_s1": 0.0,
+        "effect_s1": 0.0,
+        "sft3": 1.0,
+        "base4b_gifmcts": 0.0,
+        "random": 0.0,
+        "effect_s0": 1.0,
+        "uniform_mean": 0.33333333333333337,
+        "macro_mean": 0.33333333333333337,
+        "effect_mean": 0.33333333333333337,
+        "decoupled_mean": 0.6666666666666667
+      },
+      "minigrid:MiniGrid-ObstructedMaze-1Dlh-v0": {
+        "effect_s0_gifmcts": 0.0,
+        "effect_s2": 0.0,
+        "base4b_worldcoder": 0.0,
+        "macro_s0": 0.0,
+        "teacher": 0.0,
+        "grpo3_gifmcts": 0.0,
+        "macro_s1": 0.0,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "sft3_gifmcts": 0.0,
+        "effect_field_s0": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "base4b": 0.0,
+        "macro_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "effect_s1": 0.0,
+        "sft3": 0.0,
+        "base4b_gifmcts": 0.0,
+        "random": 0.0,
+        "effect_s0": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "minigrid:BabyAI-ActionObjDoor-v0": {
+        "effect_s0_gifmcts": 0.7,
+        "effect_s2": 0.3,
+        "base4b_worldcoder": 0.0,
+        "macro_s0": 0.7,
+        "teacher": 0.7,
+        "grpo3_gifmcts": 0.4,
+        "macro_s1": 0.7,
+        "uniform_s0": 0.7,
+        "uniform_s1": 0.5,
+        "decoupled_s2": 0.0,
+        "sft3_gifmcts": 0.4,
+        "effect_field_s0": 0.3,
+        "uniform_s2": 0.7,
+        "macro_only_s0": 0.7,
+        "sft3_prec_opt": 0.6,
+        "base4b": 0.0,
+        "macro_s2": 0.3,
+        "decoupled_s0": 0.9,
+        "decoupled_s1": 0.7,
+        "effect_s1": 0.6,
+        "sft3": 0.3,
+        "base4b_gifmcts": 0.1,
+        "random": 0.0,
+        "effect_s0": 0.7,
+        "uniform_mean": 0.6333333333333333,
+        "macro_mean": 0.5666666666666667,
+        "effect_mean": 0.5333333333333333,
+        "decoupled_mean": 0.5333333333333333
+      },
+      "minigrid:BabyAI-FindObjS5-v0": {
+        "effect_s0_gifmcts": 0.8,
+        "effect_s2": 0.6,
+        "base4b_worldcoder": 0.0,
+        "macro_s0": 0.2,
+        "teacher": 0.8,
+        "grpo3_gifmcts": 1.0,
+        "macro_s1": 0.1,
+        "uniform_s0": 0.3,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.8,
+        "sft3_gifmcts": 0.2,
+        "effect_field_s0": 0.2,
+        "uniform_s2": 0.2,
+        "macro_only_s0": 0.3,
+        "sft3_prec_opt": 0.0,
+        "base4b": 0.0,
+        "macro_s2": 0.3,
+        "decoupled_s0": 0.6,
+        "decoupled_s1": 0.8,
+        "effect_s1": 0.2,
+        "sft3": 0.0,
+        "base4b_gifmcts": 0.0,
+        "random": 0.0,
+        "effect_s0": 0.6,
+        "uniform_mean": 0.16666666666666666,
+        "macro_mean": 0.2,
+        "effect_mean": 0.4666666666666667,
+        "decoupled_mean": 0.7333333333333333
+      },
+      "minigrid:BabyAI-GoToObjDoor-v0": {
+        "effect_s0_gifmcts": 0.8,
+        "effect_s2": 0.6,
+        "base4b_worldcoder": 0.3,
+        "macro_s0": 0.7,
+        "teacher": 1.0,
+        "grpo3_gifmcts": 0.3,
+        "macro_s1": 0.3,
+        "uniform_s0": 0.4,
+        "uniform_s1": 0.7,
+        "decoupled_s2": 0.7,
+        "sft3_gifmcts": 0.7,
+        "effect_field_s0": 0.6,
+        "uniform_s2": 0.6,
+        "macro_only_s0": 0.5,
+        "sft3_prec_opt": 0.3,
+        "base4b": 0.2,
+        "macro_s2": 0.6,
+        "decoupled_s0": 0.5,
+        "decoupled_s1": 0.5,
+        "effect_s1": 0.8,
+        "sft3": 0.4,
+        "base4b_gifmcts": 0.3,
+        "random": 0.2,
+        "effect_s0": 0.8,
+        "uniform_mean": 0.5666666666666667,
+        "macro_mean": 0.5333333333333333,
+        "effect_mean": 0.7333333333333333,
+        "decoupled_mean": 0.5666666666666667
+      },
+      "minigrid:BabyAI-Pickup-v0": {
+        "effect_s0_gifmcts": 0.2,
+        "effect_s2": 0.1,
+        "base4b_worldcoder": 0.1,
+        "macro_s0": 0.2,
+        "teacher": 0.1,
+        "grpo3_gifmcts": 0.2,
+        "macro_s1": 0.0,
+        "uniform_s0": 0.2,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.2,
+        "sft3_gifmcts": 0.0,
+        "effect_field_s0": 0.2,
+        "uniform_s2": 0.5,
+        "macro_only_s0": 0.2,
+        "sft3_prec_opt": 0.4,
+        "base4b": 0.0,
+        "macro_s2": 0.2,
+        "decoupled_s0": 0.2,
+        "decoupled_s1": 0.2,
+        "effect_s1": 0.1,
+        "sft3": 0.4,
+        "base4b_gifmcts": 0.0,
+        "random": 0.0,
+        "effect_s0": 0.2,
+        "uniform_mean": 0.23333333333333334,
+        "macro_mean": 0.13333333333333333,
+        "effect_mean": 0.13333333333333333,
+        "decoupled_mean": 0.2
+      },
+      "minigrid:BabyAI-PutNextLocalS5N3-v0": {
+        "effect_s0_gifmcts": 0.4,
+        "effect_s2": 0.1,
+        "base4b_worldcoder": 0.0,
+        "macro_s0": 0.1,
+        "teacher": 0.3,
+        "grpo3_gifmcts": 0.1,
+        "macro_s1": 0.1,
+        "uniform_s0": 0.1,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "sft3_gifmcts": 0.0,
+        "effect_field_s0": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "sft3_prec_opt": 0.8,
+        "base4b": 0.0,
+        "macro_s2": 0.0,
+        "decoupled_s0": 0.2,
+        "decoupled_s1": 0.3,
+        "effect_s1": 0.4,
+        "sft3": 0.7,
+        "base4b_gifmcts": 0.0,
+        "random": 0.1,
+        "effect_s0": 0.3,
+        "uniform_mean": 0.03333333333333333,
+        "macro_mean": 0.06666666666666667,
+        "effect_mean": 0.26666666666666666,
+        "decoupled_mean": 0.16666666666666666
+      },
+      "minigrid:BabyAI-OpenDoor-v0": {
+        "effect_s0_gifmcts": 0.9,
+        "effect_s2": 0.6,
+        "base4b_worldcoder": 0.0,
+        "macro_s0": 0.8,
+        "teacher": 1.0,
+        "grpo3_gifmcts": 1.0,
+        "macro_s1": 0.8,
+        "uniform_s0": 1.0,
+        "uniform_s1": 0.8,
+        "decoupled_s2": 1.0,
+        "sft3_gifmcts": 0.9,
+        "effect_field_s0": 0.8,
+        "uniform_s2": 0.8,
+        "macro_only_s0": 0.9,
+        "sft3_prec_opt": 0.9,
+        "base4b": 0.0,
+        "macro_s2": 1.0,
+        "decoupled_s0": 0.9,
+        "decoupled_s1": 0.9,
+        "effect_s1": 0.9,
+        "sft3": 1.0,
+        "base4b_gifmcts": 0.0,
+        "random": 0.1,
+        "effect_s0": 0.8,
+        "uniform_mean": 0.8666666666666666,
+        "macro_mean": 0.8666666666666666,
+        "effect_mean": 0.7666666666666666,
+        "decoupled_mean": 0.9333333333333332
+      },
+      "minigrid:BabyAI-Unlock-v0": {
+        "effect_s0_gifmcts": 0.1,
+        "effect_s2": 0.1,
+        "base4b_worldcoder": 0.0,
+        "macro_s0": 0.2,
+        "teacher": 0.1,
+        "grpo3_gifmcts": 0.0,
+        "macro_s1": 0.1,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.1,
+        "decoupled_s2": 0.1,
+        "sft3_gifmcts": 0.0,
+        "effect_field_s0": 0.0,
+        "uniform_s2": 0.1,
+        "macro_only_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "base4b": 0.0,
+        "macro_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "effect_s1": 0.0,
+        "sft3": 0.0,
+        "base4b_gifmcts": 0.0,
+        "random": 0.0,
+        "effect_s0": 0.1,
+        "uniform_mean": 0.06666666666666667,
+        "macro_mean": 0.1,
+        "effect_mean": 0.06666666666666667,
+        "decoupled_mean": 0.03333333333333333
+      },
+      "minigrid:BabyAI-UnblockPickup-v0": {
+        "effect_s0_gifmcts": 0.1,
+        "effect_s2": 0.1,
+        "base4b_worldcoder": 0.0,
+        "macro_s0": 0.1,
+        "teacher": 0.1,
+        "grpo3_gifmcts": 0.1,
+        "macro_s1": 0.1,
+        "uniform_s0": 0.1,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.1,
+        "sft3_gifmcts": 0.0,
+        "effect_field_s0": 0.0,
+        "uniform_s2": 0.1,
+        "macro_only_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "base4b": 0.0,
+        "macro_s2": 0.1,
+        "decoupled_s0": 0.1,
+        "decoupled_s1": 0.1,
+        "effect_s1": 0.1,
+        "sft3": 0.0,
+        "base4b_gifmcts": 0.0,
+        "random": 0.0,
+        "effect_s0": 0.1,
+        "uniform_mean": 0.06666666666666667,
+        "macro_mean": 0.1,
+        "effect_mean": 0.1,
+        "decoupled_mean": 0.1
+      }
+    },
+    "all": {
+      "n_env": 19,
+      "effect_s0_gifmcts": {
+        "mean": 0.4526,
+        "ci": [
+          0.2842,
+          0.6263
+        ]
+      },
+      "effect_s2": {
+        "mean": 0.3316,
+        "ci": [
+          0.1684,
+          0.5105
+        ]
+      },
+      "base4b_worldcoder": {
+        "mean": 0.1737,
+        "ci": [
+          0.0421,
+          0.3316
+        ]
+      },
+      "macro_s0": {
+        "mean": 0.4053,
+        "ci": [
+          0.2263,
+          0.5895
+        ]
+      },
+      "teacher": {
+        "mean": 0.6105,
+        "ci": [
+          0.4211,
+          0.7947
+        ]
+      },
+      "grpo3_gifmcts": {
+        "mean": 0.4263,
+        "ci": [
+          0.2474,
+          0.6158
+        ]
+      },
+      "macro_s1": {
+        "mean": 0.2316,
+        "ci": [
+          0.1,
+          0.3895
+        ]
+      },
+      "uniform_s0": {
+        "mean": 0.3211,
+        "ci": [
+          0.1579,
+          0.5
+        ]
+      },
+      "uniform_s1": {
+        "mean": 0.2368,
+        "ci": [
+          0.0947,
+          0.3947
+        ]
+      },
+      "decoupled_s2": {
+        "mean": 0.4895,
+        "ci": [
+          0.2895,
+          0.6895
+        ]
+      },
+      "sft3_gifmcts": {
+        "mean": 0.3158,
+        "ci": [
+          0.1421,
+          0.5053
+        ]
+      },
+      "effect_field_s0": {
+        "mean": 0.3421,
+        "ci": [
+          0.1684,
+          0.5316
+        ]
+      },
+      "uniform_s2": {
+        "mean": 0.3263,
+        "ci": [
+          0.1684,
+          0.4947
+        ]
+      },
+      "macro_only_s0": {
+        "mean": 0.3632,
+        "ci": [
+          0.1895,
+          0.5526
+        ]
+      },
+      "sft3_prec_opt": {
+        "mean": 0.4053,
+        "ci": [
+          0.2158,
+          0.6
+        ]
+      },
+      "base4b": {
+        "mean": 0.1526,
+        "ci": [
+          0.0421,
+          0.2947
+        ]
+      },
+      "macro_s2": {
+        "mean": 0.3526,
+        "ci": [
+          0.1841,
+          0.5421
+        ]
+      },
+      "decoupled_s0": {
+        "mean": 0.4737,
+        "ci": [
+          0.2895,
+          0.6579
+        ]
+      },
+      "decoupled_s1": {
+        "mean": 0.3684,
+        "ci": [
+          0.2,
+          0.5475
+        ]
+      },
+      "effect_s1": {
+        "mean": 0.3105,
+        "ci": [
+          0.1579,
+          0.4789
+        ]
+      },
+      "sft3": {
+        "mean": 0.4316,
+        "ci": [
+          0.2421,
+          0.6263
+        ]
+      },
+      "base4b_gifmcts": {
+        "mean": 0.1895,
+        "ci": [
+          0.0526,
+          0.3526
+        ]
+      },
+      "random": {
+        "mean": 0.1105,
+        "ci": [
+          0.0316,
+          0.2053
+        ]
+      },
+      "effect_s0": {
+        "mean": 0.5211,
+        "ci": [
+          0.342,
+          0.6947
+        ]
+      },
+      "uniform_mean": {
+        "mean": 0.2947,
+        "ci": [
+          0.1632,
+          0.4404
+        ]
+      },
+      "macro_mean": {
+        "mean": 0.3298,
+        "ci": [
+          0.2,
+          0.4737
+        ]
+      },
+      "effect_mean": {
+        "mean": 0.3877,
+        "ci": [
+          0.2456,
+          0.5368
+        ]
+      },
+      "decoupled_mean": {
+        "mean": 0.4439,
+        "ci": [
+          0.293,
+          0.6
+        ]
+      },
+      "decoupled_mean-uniform_mean": {
+        "mean": 0.1491,
+        "ci": [
+          0.0263,
+          0.2895
+        ]
+      },
+      "decoupled_mean-macro_mean": {
+        "mean": 0.114,
+        "ci": [
+          0.0228,
+          0.2351
+        ]
+      },
+      "decoupled_mean-effect_mean": {
+        "mean": 0.0561,
+        "ci": [
+          -0.0509,
+          0.1895
+        ]
+      },
+      "decoupled_mean-base4b": {
+        "mean": 0.2912,
+        "ci": [
+          0.0982,
+          0.4825
+        ]
+      },
+      "decoupled_mean-base4b_gifmcts": {
+        "mean": 0.2544,
+        "ci": [
+          0.0737,
+          0.4368
+        ]
+      },
+      "decoupled_mean-sft3": {
+        "mean": 0.0123,
+        "ci": [
+          -0.1298,
+          0.1579
+        ]
+      },
+      "decoupled_mean-sft3_prec_opt": {
+        "mean": 0.0386,
+        "ci": [
+          -0.1298,
+          0.2175
+        ]
+      },
+      "effect_mean-uniform_mean": {
+        "mean": 0.093,
+        "ci": [
+          0.0088,
+          0.1895
+        ]
+      },
+      "effect_mean-macro_mean": {
+        "mean": 0.0579,
+        "ci": [
+          -0.0088,
+          0.1281
+        ]
+      },
+      "effect_mean-base4b": {
+        "mean": 0.2351,
+        "ci": [
+          0.0649,
+          0.4053
+        ]
+      },
+      "effect_mean-base4b_gifmcts": {
+        "mean": 0.1982,
+        "ci": [
+          0.0421,
+          0.3491
+        ]
+      },
+      "effect_mean-sft3": {
+        "mean": -0.0439,
+        "ci": [
+          -0.2053,
+          0.1123
+        ]
+      },
+      "effect_s0_gifmcts-sft3_gifmcts": {
+        "mean": 0.1368,
+        "ci": [
+          -0.0368,
+          0.2947
+        ]
+      },
+      "effect_s0_gifmcts-base4b_gifmcts": {
+        "mean": 0.2632,
+        "ci": [
+          0.0842,
+          0.4526
+        ]
+      },
+      "grpo3_gifmcts-sft3_gifmcts": {
+        "mean": 0.1105,
+        "ci": [
+          -0.0053,
+          0.2421
+        ]
+      },
+      "sft3_gifmcts-sft3": {
+        "mean": -0.1158,
+        "ci": [
+          -0.2895,
+          0.0316
+        ]
+      },
+      "sft3-base4b": {
+        "mean": 0.2789,
+        "ci": [
+          0.0211,
+          0.5211
+        ]
+      },
+      "teacher-decoupled_mean": {
+        "mean": 0.1667,
+        "ci": [
+          0.0544,
+          0.2877
+        ]
+      },
+      "teacher-effect_mean": {
+        "mean": 0.2228,
+        "ci": [
+          0.114,
+          0.3439
+        ]
+      }
+    },
+    "minigrid": {
+      "n_env": 14,
+      "effect_s0_gifmcts": {
+        "mean": 0.4643,
+        "ci": [
+          0.2571,
+          0.6714
+        ]
+      },
+      "effect_s2": {
+        "mean": 0.3929,
+        "ci": [
+          0.1929,
+          0.6
+        ]
+      },
+      "base4b_worldcoder": {
+        "mean": 0.1143,
+        "ci": [
+          0.0071,
+          0.2786
+        ]
+      },
+      "macro_s0": {
+        "mean": 0.5071,
+        "ci": [
+          0.2929,
+          0.7214
+        ]
+      },
+      "teacher": {
+        "mean": 0.6286,
+        "ci": [
+          0.4143,
+          0.8286
+        ]
+      },
+      "grpo3_gifmcts": {
+        "mean": 0.4643,
+        "ci": [
+          0.2429,
+          0.6929
+        ]
+      },
+      "macro_s1": {
+        "mean": 0.2357,
+        "ci": [
+          0.0714,
+          0.4214
+        ]
+      },
+      "uniform_s0": {
+        "mean": 0.3429,
+        "ci": [
+          0.1429,
+          0.5643
+        ]
+      },
+      "uniform_s1": {
+        "mean": 0.2571,
+        "ci": [
+          0.0786,
+          0.4571
+        ]
+      },
+      "decoupled_s2": {
+        "mean": 0.5643,
+        "ci": [
+          0.3214,
+          0.7857
+        ]
+      },
+      "sft3_gifmcts": {
+        "mean": 0.3714,
+        "ci": [
+          0.15,
+          0.6071
+        ]
+      },
+      "effect_field_s0": {
+        "mean": 0.3643,
+        "ci": [
+          0.1571,
+          0.5857
+        ]
+      },
+      "uniform_s2": {
+        "mean": 0.3643,
+        "ci": [
+          0.1714,
+          0.5714
+        ]
+      },
+      "macro_only_s0": {
+        "mean": 0.4,
+        "ci": [
+          0.1786,
+          0.6286
+        ]
+      },
+      "sft3_prec_opt": {
+        "mean": 0.5,
+        "ci": [
+          0.2643,
+          0.7286
+        ]
+      },
+      "base4b": {
+        "mean": 0.0429,
+        "ci": [
+          0.0,
+          0.1071
+        ]
+      },
+      "macro_s2": {
+        "mean": 0.3214,
+        "ci": [
+          0.1284,
+          0.5429
+        ]
+      },
+      "decoupled_s0": {
+        "mean": 0.5429,
+        "ci": [
+          0.3286,
+          0.7429
+        ]
+      },
+      "decoupled_s1": {
+        "mean": 0.3929,
+        "ci": [
+          0.1857,
+          0.6
+        ]
+      },
+      "effect_s1": {
+        "mean": 0.3286,
+        "ci": [
+          0.1429,
+          0.5286
+        ]
+      },
+      "sft3": {
+        "mean": 0.5429,
+        "ci": [
+          0.3143,
+          0.7571
+        ]
+      },
+      "base4b_gifmcts": {
+        "mean": 0.1357,
+        "ci": [
+          0.0143,
+          0.3
+        ]
+      },
+      "random": {
+        "mean": 0.05,
+        "ci": [
+          0.0,
+          0.1214
+        ]
+      },
+      "effect_s0": {
+        "mean": 0.5429,
+        "ci": [
+          0.3286,
+          0.75
+        ]
+      },
+      "uniform_mean": {
+        "mean": 0.3214,
+        "ci": [
+          0.1548,
+          0.5071
+        ]
+      },
+      "macro_mean": {
+        "mean": 0.3548,
+        "ci": [
+          0.1952,
+          0.5286
+        ]
+      },
+      "effect_mean": {
+        "mean": 0.4214,
+        "ci": [
+          0.2476,
+          0.5976
+        ]
+      },
+      "decoupled_mean": {
+        "mean": 0.5,
+        "ci": [
+          0.319,
+          0.6738
+        ]
+      },
+      "decoupled_mean-uniform_mean": {
+        "mean": 0.1786,
+        "ci": [
+          0.0167,
+          0.3571
+        ]
+      },
+      "decoupled_mean-macro_mean": {
+        "mean": 0.1452,
+        "ci": [
+          0.0238,
+          0.3024
+        ]
+      },
+      "decoupled_mean-effect_mean": {
+        "mean": 0.0786,
+        "ci": [
+          -0.0667,
+          0.2548
+        ]
+      },
+      "decoupled_mean-base4b": {
+        "mean": 0.4571,
+        "ci": [
+          0.2881,
+          0.6214
+        ]
+      },
+      "decoupled_mean-base4b_gifmcts": {
+        "mean": 0.3643,
+        "ci": [
+          0.1929,
+          0.5452
+        ]
+      },
+      "decoupled_mean-sft3": {
+        "mean": -0.0429,
+        "ci": [
+          -0.219,
+          0.1381
+        ]
+      },
+      "decoupled_mean-sft3_prec_opt": {
+        "mean": 0.0,
+        "ci": [
+          -0.2143,
+          0.2357
+        ]
+      },
+      "effect_mean-uniform_mean": {
+        "mean": 0.1,
+        "ci": [
+          -0.0071,
+          0.2238
+        ]
+      },
+      "effect_mean-macro_mean": {
+        "mean": 0.0667,
+        "ci": [
+          -0.019,
+          0.1595
+        ]
+      },
+      "effect_mean-base4b": {
+        "mean": 0.3786,
+        "ci": [
+          0.2238,
+          0.5357
+        ]
+      },
+      "effect_mean-base4b_gifmcts": {
+        "mean": 0.2857,
+        "ci": [
+          0.1429,
+          0.4333
+        ]
+      },
+      "effect_mean-sft3": {
+        "mean": -0.1214,
+        "ci": [
+          -0.3143,
+          0.069
+        ]
+      },
+      "effect_s0_gifmcts-sft3_gifmcts": {
+        "mean": 0.0929,
+        "ci": [
+          -0.1214,
+          0.2714
+        ]
+      },
+      "effect_s0_gifmcts-base4b_gifmcts": {
+        "mean": 0.3286,
+        "ci": [
+          0.1071,
+          0.55
+        ]
+      },
+      "grpo3_gifmcts-sft3_gifmcts": {
+        "mean": 0.0929,
+        "ci": [
+          -0.0429,
+          0.25
+        ]
+      },
+      "sft3_gifmcts-sft3": {
+        "mean": -0.1714,
+        "ci": [
+          -0.3929,
+          0.0214
+        ]
+      },
+      "sft3-base4b": {
+        "mean": 0.5,
+        "ci": [
+          0.2857,
+          0.7143
+        ]
+      },
+      "teacher-decoupled_mean": {
+        "mean": 0.1286,
+        "ci": [
+          0.0143,
+          0.2476
+        ]
+      },
+      "teacher-effect_mean": {
+        "mean": 0.2071,
+        "ci": [
+          0.0881,
+          0.3381
+        ]
+      }
+    },
+    "arcade": {
+      "n_env": 4,
+      "effect_s0_gifmcts": {
+        "mean": 0.525,
+        "ci": [
+          0.175,
+          0.8
+        ]
+      },
+      "effect_s2": {
+        "mean": 0.2,
+        "ci": [
+          0.0,
+          0.525
+        ]
+      },
+      "base4b_worldcoder": {
+        "mean": 0.425,
+        "ci": [
+          0.025,
+          0.825
+        ]
+      },
+      "macro_s0": {
+        "mean": 0.15,
+        "ci": [
+          0.0,
+          0.45
+        ]
+      },
+      "teacher": {
+        "mean": 0.7,
+        "ci": [
+          0.3,
+          1.0
+        ]
+      },
+      "grpo3_gifmcts": {
+        "mean": 0.4,
+        "ci": [
+          0.075,
+          0.725
+        ]
+      },
+      "macro_s1": {
+        "mean": 0.275,
+        "ci": [
+          0.0,
+          0.575
+        ]
+      },
+      "uniform_s0": {
+        "mean": 0.325,
+        "ci": [
+          0.0,
+          0.675
+        ]
+      },
+      "uniform_s1": {
+        "mean": 0.225,
+        "ci": [
+          0.0,
+          0.475
+        ]
+      },
+      "decoupled_s2": {
+        "mean": 0.35,
+        "ci": [
+          0.0,
+          0.725
+        ]
+      },
+      "sft3_gifmcts": {
+        "mean": 0.2,
+        "ci": [
+          0.0,
+          0.525
+        ]
+      },
+      "effect_field_s0": {
+        "mean": 0.35,
+        "ci": [
+          0.0,
+          0.75
+        ]
+      },
+      "uniform_s2": {
+        "mean": 0.275,
+        "ci": [
+          0.0,
+          0.575
+        ]
+      },
+      "macro_only_s0": {
+        "mean": 0.325,
+        "ci": [
+          0.0,
+          0.675
+        ]
+      },
+      "sft3_prec_opt": {
+        "mean": 0.175,
+        "ci": [
+          0.0,
+          0.525
+        ]
+      },
+      "base4b": {
+        "mean": 0.575,
+        "ci": [
+          0.225,
+          0.875
+        ]
+      },
+      "macro_s2": {
+        "mean": 0.55,
+        "ci": [
+          0.15,
+          0.9
+        ]
+      },
+      "decoupled_s0": {
+        "mean": 0.35,
+        "ci": [
+          0.0,
+          0.725
+        ]
+      },
+      "decoupled_s1": {
+        "mean": 0.375,
+        "ci": [
+          0.025,
+          0.725
+        ]
+      },
+      "effect_s1": {
+        "mean": 0.325,
+        "ci": [
+          0.0,
+          0.675
+        ]
+      },
+      "sft3": {
+        "mean": 0.15,
+        "ci": [
+          0.0,
+          0.45
+        ]
+      },
+      "base4b_gifmcts": {
+        "mean": 0.425,
+        "ci": [
+          0.025,
+          0.825
+        ]
+      },
+      "random": {
+        "mean": 0.35,
+        "ci": [
+          0.1,
+          0.6
+        ]
+      },
+      "effect_s0": {
+        "mean": 0.575,
+        "ci": [
+          0.175,
+          0.875
+        ]
+      },
+      "uniform_mean": {
+        "mean": 0.275,
+        "ci": [
+          0.0583,
+          0.5083
+        ]
+      },
+      "macro_mean": {
+        "mean": 0.325,
+        "ci": [
+          0.0667,
+          0.5833
+        ]
+      },
+      "effect_mean": {
+        "mean": 0.3667,
+        "ci": [
+          0.1,
+          0.6167
+        ]
+      },
+      "decoupled_mean": {
+        "mean": 0.3583,
+        "ci": [
+          0.0917,
+          0.6333
+        ]
+      },
+      "decoupled_mean-uniform_mean": {
+        "mean": 0.0833,
+        "ci": [
+          -0.0667,
+          0.25
+        ]
+      },
+      "decoupled_mean-macro_mean": {
+        "mean": 0.0333,
+        "ci": [
+          -0.0417,
+          0.1167
+        ]
+      },
+      "decoupled_mean-effect_mean": {
+        "mean": -0.0083,
+        "ci": [
+          -0.0667,
+          0.0333
+        ]
+      },
+      "decoupled_mean-base4b": {
+        "mean": -0.2167,
+        "ci": [
+          -0.5585,
+          0.075
+        ]
+      },
+      "decoupled_mean-base4b_gifmcts": {
+        "mean": -0.0667,
+        "ci": [
+          -0.525,
+          0.3417
+        ]
+      },
+      "decoupled_mean-sft3": {
+        "mean": 0.2083,
+        "ci": [
+          0.025,
+          0.4083
+        ]
+      },
+      "decoupled_mean-sft3_prec_opt": {
+        "mean": 0.1833,
+        "ci": [
+          0.0,
+          0.4
+        ]
+      },
+      "effect_mean-uniform_mean": {
+        "mean": 0.0917,
+        "ci": [
+          -0.0333,
+          0.25
+        ]
+      },
+      "effect_mean-macro_mean": {
+        "mean": 0.0417,
+        "ci": [
+          -0.0417,
+          0.1417
+        ]
+      },
+      "effect_mean-base4b": {
+        "mean": -0.2083,
+        "ci": [
+          -0.5167,
+          0.05
+        ]
+      },
+      "effect_mean-base4b_gifmcts": {
+        "mean": -0.0583,
+        "ci": [
+          -0.4833,
+          0.3333
+        ]
+      },
+      "effect_mean-sft3": {
+        "mean": 0.2167,
+        "ci": [
+          0.0167,
+          0.4167
+        ]
+      },
+      "effect_s0_gifmcts-sft3_gifmcts": {
+        "mean": 0.325,
+        "ci": [
+          0.0,
+          0.675
+        ]
+      },
+      "effect_s0_gifmcts-base4b_gifmcts": {
+        "mean": 0.1,
+        "ci": [
+          -0.25,
+          0.525
+        ]
+      },
+      "grpo3_gifmcts-sft3_gifmcts": {
+        "mean": 0.2,
+        "ci": [
+          0.0,
+          0.475
+        ]
+      },
+      "sft3_gifmcts-sft3": {
+        "mean": 0.05,
+        "ci": [
+          0.0,
+          0.15
+        ]
+      },
+      "sft3-base4b": {
+        "mean": -0.425,
+        "ci": [
+          -0.825,
+          -0.025
+        ]
+      },
+      "teacher-decoupled_mean": {
+        "mean": 0.3417,
+        "ci": [
+          0.025,
+          0.65
+        ]
+      },
+      "teacher-effect_mean": {
+        "mean": 0.3333,
+        "ci": [
+          0.05,
+          0.6167
+        ]
+      }
+    }
+  },
+  "dev14": {
+    "envs": {
+      "game:pong": {
+        "random": 0.2,
+        "sft3": 0.3,
+        "sft3_prec_opt": 0.3,
+        "uniform_s0": 0.4,
+        "uniform_s1": 0.1,
+        "uniform_s2": 0.5,
+        "macro_s0": 0.4,
+        "macro_s1": 0.4,
+        "macro_s2": 0.4,
+        "macro_only_s0": 0.0,
+        "effect_field_s0": 0.3,
+        "effect_s0": 0.0,
+        "effect_s1": 0.0,
+        "effect_s2": 0.5,
+        "decoupled_s0": 0.4,
+        "decoupled_s1": 0.4,
+        "decoupled_s2": 0.4,
+        "teacher": 0.5,
+        "uniform_mean": 0.3333333333333333,
+        "macro_mean": 0.4,
+        "effect_mean": 0.16666666666666666,
+        "decoupled_mean": 0.4
+      },
+      "lite:breakout": {
+        "random": 0.0,
+        "sft3": 0.1,
+        "sft3_prec_opt": 0.1,
+        "uniform_s0": 0.1,
+        "uniform_s1": 0.1,
+        "uniform_s2": 0.1,
+        "macro_s0": 0.1,
+        "macro_s1": 1.0,
+        "macro_s2": 0.1,
+        "macro_only_s0": 0.1,
+        "effect_field_s0": 0.0,
+        "effect_s0": 1.0,
+        "effect_s1": 1.0,
+        "effect_s2": 0.1,
+        "decoupled_s0": 1.0,
+        "decoupled_s1": 1.0,
+        "decoupled_s2": 0.1,
+        "teacher": 0.1,
+        "uniform_mean": 0.1,
+        "macro_mean": 0.4,
+        "effect_mean": 0.7,
+        "decoupled_mean": 0.7
+      },
+      "lite:craft": {
+        "random": 0.9,
+        "sft3": 1.0,
+        "sft3_prec_opt": 1.0,
+        "uniform_s0": 1.0,
+        "uniform_s1": 1.0,
+        "uniform_s2": 1.0,
+        "macro_s0": 1.0,
+        "macro_s1": 1.0,
+        "macro_s2": 0.0,
+        "macro_only_s0": 1.0,
+        "effect_field_s0": 1.0,
+        "effect_s0": 1.0,
+        "effect_s1": 1.0,
+        "effect_s2": 1.0,
+        "decoupled_s0": 1.0,
+        "decoupled_s1": 1.0,
+        "decoupled_s2": 1.0,
+        "teacher": 1.0,
+        "uniform_mean": 1.0,
+        "macro_mean": 0.6666666666666667,
+        "effect_mean": 1.0,
+        "decoupled_mean": 1.0
+      },
+      "cwmb:CliffWalking-v0": {
+        "random": 0.0,
+        "sft3": 0.0,
+        "sft3_prec_opt": 0.0,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.0,
+        "uniform_s2": 0.0,
+        "macro_s0": 0.0,
+        "macro_s1": 0.0,
+        "macro_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "effect_s0": 0.0,
+        "effect_s1": 0.0,
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "teacher": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "cwmb:Taxi-v3": {
+        "random": 0.0,
+        "sft3": 0.0,
+        "sft3_prec_opt": 0.0,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.0,
+        "uniform_s2": 0.0,
+        "macro_s0": 0.0,
+        "macro_s1": 0.0,
+        "macro_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "effect_s0": 0.0,
+        "effect_s1": 0.0,
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "teacher": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "cwmb:CartPole-v1": {
+        "random": 0.0,
+        "sft3": 0.0,
+        "sft3_prec_opt": 0.0,
+        "uniform_s0": 0.9,
+        "uniform_s1": 1.0,
+        "uniform_s2": 0.4,
+        "macro_s0": 0.9,
+        "macro_s1": 1.0,
+        "macro_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "effect_s0": 0.0,
+        "effect_s1": 1.0,
+        "effect_s2": 0.5,
+        "decoupled_s0": 1.0,
+        "decoupled_s1": 1.0,
+        "decoupled_s2": 1.0,
+        "teacher": 1.0,
+        "uniform_mean": 0.7666666666666667,
+        "macro_mean": 0.6333333333333334,
+        "effect_mean": 0.5,
+        "decoupled_mean": 1.0
+      },
+      "cwmb:MountainCar-v0": {
+        "random": 0.0,
+        "sft3": 0.0,
+        "sft3_prec_opt": 0.0,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.0,
+        "uniform_s2": 0.0,
+        "macro_s0": 0.0,
+        "macro_s1": 0.0,
+        "macro_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "effect_s0": 0.0,
+        "effect_s1": 0.0,
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "teacher": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "minigrid:MiniGrid-UnlockPickup-v0": {
+        "random": 0.0,
+        "sft3": 0.0,
+        "sft3_prec_opt": 0.0,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.0,
+        "uniform_s2": 0.0,
+        "macro_s0": 0.0,
+        "macro_s1": 0.0,
+        "macro_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "effect_s0": 0.0,
+        "effect_s1": 0.0,
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "teacher": 0.5,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "minigrid:MiniGrid-Fetch-6x6-N2-v0": {
+        "random": 0.2,
+        "sft3": 0.0,
+        "sft3_prec_opt": 0.0,
+        "uniform_s0": 0.0,
+        "uniform_s1": 0.0,
+        "uniform_s2": 0.8,
+        "macro_s0": 0.3,
+        "macro_s1": 1.0,
+        "macro_s2": 0.8,
+        "macro_only_s0": 0.5,
+        "effect_field_s0": 0.0,
+        "effect_s0": 0.4,
+        "effect_s1": 0.5,
+        "effect_s2": 0.7,
+        "decoupled_s0": 1.0,
+        "decoupled_s1": 1.0,
+        "decoupled_s2": 1.0,
+        "teacher": 0.8,
+        "uniform_mean": 0.2666666666666667,
+        "macro_mean": 0.7,
+        "effect_mean": 0.5333333333333333,
+        "decoupled_mean": 1.0
+      },
+      "minigrid:MiniGrid-RedBlueDoors-6x6-v0": {
+        "random": 0.0,
+        "sft3": 0.0,
+        "sft3_prec_opt": 0.0,
+        "uniform_s0": 0.7,
+        "uniform_s1": 0.6,
+        "uniform_s2": 0.5,
+        "macro_s0": 0.0,
+        "macro_s1": 0.5,
+        "macro_s2": 0.6,
+        "macro_only_s0": 0.5,
+        "effect_field_s0": 0.0,
+        "effect_s0": 0.7,
+        "effect_s1": 0.3,
+        "effect_s2": 0.7,
+        "decoupled_s0": 0.7,
+        "decoupled_s1": 0.6,
+        "decoupled_s2": 0.0,
+        "teacher": 1.0,
+        "uniform_mean": 0.5999999999999999,
+        "macro_mean": 0.3666666666666667,
+        "effect_mean": 0.5666666666666667,
+        "decoupled_mean": 0.4333333333333333
+      },
+      "minigrid:MiniGrid-PutNear-6x6-N2-v0": {
+        "random": 0.0,
+        "sft3": 0.0,
+        "sft3_prec_opt": 0.0,
+        "uniform_s0": 0.2,
+        "uniform_s1": 0.2,
+        "uniform_s2": 0.0,
+        "macro_s0": 0.2,
+        "macro_s1": 0.3,
+        "macro_s2": 0.1,
+        "macro_only_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "effect_s0": 0.1,
+        "effect_s1": 0.0,
+        "effect_s2": 0.2,
+        "decoupled_s0": 0.2,
+        "decoupled_s1": 0.4,
+        "decoupled_s2": 0.0,
+        "teacher": 0.4,
+        "uniform_mean": 0.13333333333333333,
+        "macro_mean": 0.2,
+        "effect_mean": 0.1,
+        "decoupled_mean": 0.19999999999999998
+      },
+      "minigrid:BabyAI-OpenDoorsOrderN2-v0": {
+        "random": 0.0,
+        "sft3": 0.9,
+        "sft3_prec_opt": 0.8,
+        "uniform_s0": 0.5,
+        "uniform_s1": 0.9,
+        "uniform_s2": 1.0,
+        "macro_s0": 1.0,
+        "macro_s1": 0.5,
+        "macro_s2": 0.9,
+        "macro_only_s0": 0.5,
+        "effect_field_s0": 0.0,
+        "effect_s0": 0.9,
+        "effect_s1": 0.9,
+        "effect_s2": 0.4,
+        "decoupled_s0": 0.8,
+        "decoupled_s1": 0.9,
+        "decoupled_s2": 0.4,
+        "teacher": 1.0,
+        "uniform_mean": 0.8,
+        "macro_mean": 0.8,
+        "effect_mean": 0.7333333333333333,
+        "decoupled_mean": 0.7
+      },
+      "minigrid:BabyAI-GoToLocal-v0": {
+        "random": 0.2,
+        "sft3": 0.1,
+        "sft3_prec_opt": 0.3,
+        "uniform_s0": 0.3,
+        "uniform_s1": 0.5,
+        "uniform_s2": 1.0,
+        "macro_s0": 0.8,
+        "macro_s1": 0.9,
+        "macro_s2": 0.6,
+        "macro_only_s0": 0.6,
+        "effect_field_s0": 0.4,
+        "effect_s0": 0.7,
+        "effect_s1": 0.9,
+        "effect_s2": 0.9,
+        "decoupled_s0": 0.9,
+        "decoupled_s1": 1.0,
+        "decoupled_s2": 0.9,
+        "teacher": 0.3,
+        "uniform_mean": 0.5999999999999999,
+        "macro_mean": 0.7666666666666666,
+        "effect_mean": 0.8333333333333333,
+        "decoupled_mean": 0.9333333333333332
+      },
+      "minigrid:BabyAI-PickupLoc-v0": {
+        "random": 0.2,
+        "sft3": 0.9,
+        "sft3_prec_opt": 0.9,
+        "uniform_s0": 0.1,
+        "uniform_s1": 0.0,
+        "uniform_s2": 0.0,
+        "macro_s0": 0.4,
+        "macro_s1": 0.6,
+        "macro_s2": 0.3,
+        "macro_only_s0": 0.0,
+        "effect_field_s0": 0.2,
+        "effect_s0": 0.7,
+        "effect_s1": 0.6,
+        "effect_s2": 0.7,
+        "decoupled_s0": 0.2,
+        "decoupled_s1": 0.9,
+        "decoupled_s2": 1.0,
+        "teacher": 0.9,
+        "uniform_mean": 0.03333333333333333,
+        "macro_mean": 0.4333333333333333,
+        "effect_mean": 0.6666666666666666,
+        "decoupled_mean": 0.7
+      }
+    },
+    "all": {
+      "n_env": 14,
+      "random": {
+        "mean": 0.1214,
+        "ci": [
+          0.0214,
+          0.2714
+        ]
+      },
+      "sft3": {
+        "mean": 0.2357,
+        "ci": [
+          0.0571,
+          0.45
+        ]
+      },
+      "sft3_prec_opt": {
+        "mean": 0.2429,
+        "ci": [
+          0.0643,
+          0.45
+        ]
+      },
+      "uniform_s0": {
+        "mean": 0.3,
+        "ci": [
+          0.1214,
+          0.4929
+        ]
+      },
+      "uniform_s1": {
+        "mean": 0.3143,
+        "ci": [
+          0.1143,
+          0.5357
+        ]
+      },
+      "uniform_s2": {
+        "mean": 0.3786,
+        "ci": [
+          0.1643,
+          0.6
+        ]
+      },
+      "macro_s0": {
+        "mean": 0.3643,
+        "ci": [
+          0.1643,
+          0.5786
+        ]
+      },
+      "macro_s1": {
+        "mean": 0.5143,
+        "ci": [
+          0.3071,
+          0.7214
+        ]
+      },
+      "macro_s2": {
+        "mean": 0.2714,
+        "ci": [
+          0.1071,
+          0.4571
+        ]
+      },
+      "macro_only_s0": {
+        "mean": 0.2286,
+        "ci": [
+          0.0714,
+          0.4071
+        ]
+      },
+      "effect_field_s0": {
+        "mean": 0.1357,
+        "ci": [
+          0.0143,
+          0.3
+        ]
+      },
+      "effect_s0": {
+        "mean": 0.3929,
+        "ci": [
+          0.1786,
+          0.6143
+        ]
+      },
+      "effect_s1": {
+        "mean": 0.4429,
+        "ci": [
+          0.2143,
+          0.6714
+        ]
+      },
+      "effect_s2": {
+        "mean": 0.4071,
+        "ci": [
+          0.2214,
+          0.6
+        ]
+      },
+      "decoupled_s0": {
+        "mean": 0.5143,
+        "ci": [
+          0.2929,
+          0.7286
+        ]
+      },
+      "decoupled_s1": {
+        "mean": 0.5857,
+        "ci": [
+          0.3571,
+          0.8
+        ]
+      },
+      "decoupled_s2": {
+        "mean": 0.4143,
+        "ci": [
+          0.1857,
+          0.65
+        ]
+      },
+      "teacher": {
+        "mean": 0.5357,
+        "ci": [
+          0.3214,
+          0.75
+        ]
+      },
+      "uniform_mean": {
+        "mean": 0.331,
+        "ci": [
+          0.1571,
+          0.5167
+        ]
+      },
+      "macro_mean": {
+        "mean": 0.3833,
+        "ci": [
+          0.2262,
+          0.5405
+        ]
+      },
+      "effect_mean": {
+        "mean": 0.4143,
+        "ci": [
+          0.2333,
+          0.5976
+        ]
+      },
+      "decoupled_mean": {
+        "mean": 0.5048,
+        "ci": [
+          0.2976,
+          0.7071
+        ]
+      },
+      "decoupled_mean-uniform_mean": {
+        "mean": 0.1738,
+        "ci": [
+          0.0333,
+          0.331
+        ]
+      },
+      "decoupled_mean-macro_mean": {
+        "mean": 0.1214,
+        "ci": [
+          0.0381,
+          0.2071
+        ]
+      },
+      "decoupled_mean-effect_mean": {
+        "mean": 0.0905,
+        "ci": [
+          -0.0071,
+          0.2024
+        ]
+      },
+      "decoupled_mean-sft3": {
+        "mean": 0.269,
+        "ci": [
+          0.0595,
+          0.4952
+        ]
+      },
+      "decoupled_mean-sft3_prec_opt": {
+        "mean": 0.2619,
+        "ci": [
+          0.0667,
+          0.4786
+        ]
+      },
+      "effect_mean-uniform_mean": {
+        "mean": 0.0833,
+        "ci": [
+          -0.0429,
+          0.2286
+        ]
+      },
+      "effect_mean-macro_mean": {
+        "mean": 0.031,
+        "ci": [
+          -0.0667,
+          0.1286
+        ]
+      },
+      "effect_mean-sft3": {
+        "mean": 0.1786,
+        "ci": [
+          0.0142,
+          0.35
+        ]
+      },
+      "macro_mean-uniform_mean": {
+        "mean": 0.0524,
+        "ci": [
+          -0.0619,
+          0.1714
+        ]
+      },
+      "teacher-decoupled_mean": {
+        "mean": 0.031,
+        "ci": [
+          -0.1548,
+          0.2071
+        ]
+      },
+      "teacher-effect_mean": {
+        "mean": 0.1214,
+        "ci": [
+          -0.069,
+          0.2929
+        ]
+      }
+    },
+    "minigrid": {
+      "n_env": 7,
+      "random": {
+        "mean": 0.0857,
+        "ci": [
+          0.0,
+          0.1857
+        ]
+      },
+      "sft3": {
+        "mean": 0.2714,
+        "ci": [
+          0.0,
+          0.5857
+        ]
+      },
+      "sft3_prec_opt": {
+        "mean": 0.2857,
+        "ci": [
+          0.0143,
+          0.5857
+        ]
+      },
+      "uniform_s0": {
+        "mean": 0.2571,
+        "ci": [
+          0.0714,
+          0.4714
+        ]
+      },
+      "uniform_s1": {
+        "mean": 0.3143,
+        "ci": [
+          0.0714,
+          0.5857
+        ]
+      },
+      "uniform_s2": {
+        "mean": 0.4714,
+        "ci": [
+          0.1429,
+          0.8
+        ]
+      },
+      "macro_s0": {
+        "mean": 0.3857,
+        "ci": [
+          0.1286,
+          0.6714
+        ]
+      },
+      "macro_s1": {
+        "mean": 0.5429,
+        "ci": [
+          0.2857,
+          0.7857
+        ]
+      },
+      "macro_s2": {
+        "mean": 0.4714,
+        "ci": [
+          0.2143,
+          0.7143
+        ]
+      },
+      "macro_only_s0": {
+        "mean": 0.3,
+        "ci": [
+          0.0857,
+          0.5143
+        ]
+      },
+      "effect_field_s0": {
+        "mean": 0.0857,
+        "ci": [
+          0.0,
+          0.2286
+        ]
+      },
+      "effect_s0": {
+        "mean": 0.5,
+        "ci": [
+          0.2429,
+          0.7429
+        ]
+      },
+      "effect_s1": {
+        "mean": 0.4571,
+        "ci": [
+          0.1857,
+          0.7286
+        ]
+      },
+      "effect_s2": {
+        "mean": 0.5143,
+        "ci": [
+          0.2714,
+          0.7429
+        ]
+      },
+      "decoupled_s0": {
+        "mean": 0.5429,
+        "ci": [
+          0.2571,
+          0.8143
+        ]
+      },
+      "decoupled_s1": {
+        "mean": 0.6857,
+        "ci": [
+          0.4,
+          0.9286
+        ]
+      },
+      "decoupled_s2": {
+        "mean": 0.4714,
+        "ci": [
+          0.1429,
+          0.8143
+        ]
+      },
+      "teacher": {
+        "mean": 0.7,
+        "ci": [
+          0.4714,
+          0.9
+        ]
+      },
+      "uniform_mean": {
+        "mean": 0.3476,
+        "ci": [
+          0.1333,
+          0.5762
+        ]
+      },
+      "macro_mean": {
+        "mean": 0.4667,
+        "ci": [
+          0.2476,
+          0.6714
+        ]
+      },
+      "effect_mean": {
+        "mean": 0.4905,
+        "ci": [
+          0.2524,
+          0.7
+        ]
+      },
+      "decoupled_mean": {
+        "mean": 0.5667,
+        "ci": [
+          0.3048,
+          0.8143
+        ]
+      },
+      "decoupled_mean-uniform_mean": {
+        "mean": 0.219,
+        "ci": [
+          -0.0238,
+          0.481
+        ]
+      },
+      "decoupled_mean-macro_mean": {
+        "mean": 0.1,
+        "ci": [
+          -0.019,
+          0.2238
+        ]
+      },
+      "decoupled_mean-effect_mean": {
+        "mean": 0.0762,
+        "ci": [
+          -0.0619,
+          0.2333
+        ]
+      },
+      "decoupled_mean-sft3": {
+        "mean": 0.2952,
+        "ci": [
+          -0.0286,
+          0.6429
+        ]
+      },
+      "decoupled_mean-sft3_prec_opt": {
+        "mean": 0.281,
+        "ci": [
+          -0.0048,
+          0.6
+        ]
+      },
+      "effect_mean-uniform_mean": {
+        "mean": 0.1429,
+        "ci": [
+          -0.019,
+          0.3381
+        ]
+      },
+      "effect_mean-macro_mean": {
+        "mean": 0.0238,
+        "ci": [
+          -0.0905,
+          0.1476
+        ]
+      },
+      "effect_mean-sft3": {
+        "mean": 0.219,
+        "ci": [
+          -0.0476,
+          0.5
+        ]
+      },
+      "macro_mean-uniform_mean": {
+        "mean": 0.119,
+        "ci": [
+          -0.0476,
+          0.2905
+        ]
+      },
+      "teacher-decoupled_mean": {
+        "mean": 0.1333,
+        "ci": [
+          -0.1905,
+          0.4048
+        ]
+      },
+      "teacher-effect_mean": {
+        "mean": 0.2095,
+        "ci": [
+          -0.0714,
+          0.4238
+        ]
+      }
+    },
+    "arcade": {
+      "n_env": 3,
+      "random": {
+        "mean": 0.3667,
+        "ci": [
+          0.0,
+          0.9
+        ]
+      },
+      "sft3": {
+        "mean": 0.4667,
+        "ci": [
+          0.0667,
+          1.0
+        ]
+      },
+      "sft3_prec_opt": {
+        "mean": 0.4667,
+        "ci": [
+          0.0667,
+          1.0
+        ]
+      },
+      "uniform_s0": {
+        "mean": 0.5,
+        "ci": [
+          0.1,
+          1.0
+        ]
+      },
+      "uniform_s1": {
+        "mean": 0.4,
+        "ci": [
+          0.0333,
+          1.0
+        ]
+      },
+      "uniform_s2": {
+        "mean": 0.5333,
+        "ci": [
+          0.1,
+          1.0
+        ]
+      },
+      "macro_s0": {
+        "mean": 0.5,
+        "ci": [
+          0.1,
+          1.0
+        ]
+      },
+      "macro_s1": {
+        "mean": 0.8,
+        "ci": [
+          0.4333,
+          1.0
+        ]
+      },
+      "macro_s2": {
+        "mean": 0.1667,
+        "ci": [
+          0.0,
+          0.4333
+        ]
+      },
+      "macro_only_s0": {
+        "mean": 0.3667,
+        "ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "effect_field_s0": {
+        "mean": 0.4333,
+        "ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "effect_s0": {
+        "mean": 0.6667,
+        "ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "effect_s1": {
+        "mean": 0.6667,
+        "ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "effect_s2": {
+        "mean": 0.5333,
+        "ci": [
+          0.1,
+          1.0
+        ]
+      },
+      "decoupled_s0": {
+        "mean": 0.8,
+        "ci": [
+          0.4333,
+          1.0
+        ]
+      },
+      "decoupled_s1": {
+        "mean": 0.8,
+        "ci": [
+          0.4333,
+          1.0
+        ]
+      },
+      "decoupled_s2": {
+        "mean": 0.5,
+        "ci": [
+          0.1,
+          1.0
+        ]
+      },
+      "teacher": {
+        "mean": 0.5333,
+        "ci": [
+          0.1,
+          1.0
+        ]
+      },
+      "uniform_mean": {
+        "mean": 0.4778,
+        "ci": [
+          0.1,
+          1.0
+        ]
+      },
+      "macro_mean": {
+        "mean": 0.4889,
+        "ci": [
+          0.3111,
+          0.6667
+        ]
+      },
+      "effect_mean": {
+        "mean": 0.6222,
+        "ci": [
+          0.1778,
+          1.0
+        ]
+      },
+      "decoupled_mean": {
+        "mean": 0.7,
+        "ci": [
+          0.4,
+          1.0
+        ]
+      },
+      "decoupled_mean-uniform_mean": {
+        "mean": 0.2222,
+        "ci": [
+          -0.0444,
+          0.5778
+        ]
+      },
+      "decoupled_mean-macro_mean": {
+        "mean": 0.2111,
+        "ci": [
+          0.0,
+          0.3333
+        ]
+      },
+      "decoupled_mean-effect_mean": {
+        "mean": 0.0778,
+        "ci": [
+          -0.0333,
+          0.2892
+        ]
+      },
+      "decoupled_mean-sft3": {
+        "mean": 0.2333,
+        "ci": [
+          -0.1,
+          0.6
+        ]
+      },
+      "decoupled_mean-sft3_prec_opt": {
+        "mean": 0.2333,
+        "ci": [
+          -0.1,
+          0.6
+        ]
+      },
+      "effect_mean-uniform_mean": {
+        "mean": 0.1444,
+        "ci": [
+          -0.1667,
+          0.5778
+        ]
+      },
+      "effect_mean-macro_mean": {
+        "mean": 0.1333,
+        "ci": [
+          -0.2333,
+          0.3333
+        ]
+      },
+      "effect_mean-sft3": {
+        "mean": 0.1556,
+        "ci": [
+          -0.1667,
+          0.5778
+        ]
+      },
+      "macro_mean-uniform_mean": {
+        "mean": 0.0111,
+        "ci": [
+          -0.3333,
+          0.3
+        ]
+      },
+      "teacher-decoupled_mean": {
+        "mean": -0.1667,
+        "ci": [
+          -0.5778,
+          0.2
+        ]
+      },
+      "teacher-effect_mean": {
+        "mean": -0.0889,
+        "ci": [
+          -0.5778,
+          0.3333
+        ]
+      }
+    }
+  },
+  "all34": {
+    "envs": {
+      "game:pong": {
+        "effect_s2": 0.5,
+        "decoupled_s0": 0.4,
+        "effect_field_s0": 0.3,
+        "decoupled_s1": 0.4,
+        "macro_s0": 0.4,
+        "effect_s1": 0.0,
+        "teacher": 0.5,
+        "sft3": 0.3,
+        "uniform_s0": 0.4,
+        "random": 0.2,
+        "uniform_s1": 0.1,
+        "decoupled_s2": 0.4,
+        "uniform_s2": 0.5,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.0,
+        "sft3_prec_opt": 0.3,
+        "macro_s2": 0.4,
+        "macro_s1": 0.4,
+        "uniform_mean": 0.3333333333333333,
+        "macro_mean": 0.4,
+        "effect_mean": 0.16666666666666666,
+        "decoupled_mean": 0.4
+      },
+      "lite:breakout": {
+        "effect_s2": 0.1,
+        "decoupled_s0": 1.0,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 1.0,
+        "macro_s0": 0.1,
+        "effect_s1": 1.0,
+        "teacher": 0.1,
+        "sft3": 0.1,
+        "uniform_s0": 0.1,
+        "random": 0.0,
+        "uniform_s1": 0.1,
+        "decoupled_s2": 0.1,
+        "uniform_s2": 0.1,
+        "macro_only_s0": 0.1,
+        "effect_s0": 1.0,
+        "sft3_prec_opt": 0.1,
+        "macro_s2": 0.1,
+        "macro_s1": 1.0,
+        "uniform_mean": 0.1,
+        "macro_mean": 0.4,
+        "effect_mean": 0.7,
+        "decoupled_mean": 0.7
+      },
+      "lite:craft": {
+        "effect_s2": 1.0,
+        "decoupled_s0": 1.0,
+        "effect_field_s0": 1.0,
+        "decoupled_s1": 1.0,
+        "macro_s0": 1.0,
+        "effect_s1": 1.0,
+        "teacher": 1.0,
+        "sft3": 1.0,
+        "uniform_s0": 1.0,
+        "random": 0.9,
+        "uniform_s1": 1.0,
+        "decoupled_s2": 1.0,
+        "uniform_s2": 1.0,
+        "macro_only_s0": 1.0,
+        "effect_s0": 1.0,
+        "sft3_prec_opt": 1.0,
+        "macro_s2": 0.0,
+        "macro_s1": 1.0,
+        "uniform_mean": 1.0,
+        "macro_mean": 0.6666666666666667,
+        "effect_mean": 1.0,
+        "decoupled_mean": 1.0
+      },
+      "cwmb:CliffWalking-v0": {
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "macro_s0": 0.0,
+        "effect_s1": 0.0,
+        "teacher": 0.0,
+        "sft3": 0.0,
+        "uniform_s0": 0.0,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.0,
+        "macro_s1": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "cwmb:Taxi-v3": {
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "macro_s0": 0.0,
+        "effect_s1": 0.0,
+        "teacher": 0.0,
+        "sft3": 0.0,
+        "uniform_s0": 0.0,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.0,
+        "macro_s1": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "cwmb:CartPole-v1": {
+        "effect_s2": 0.5,
+        "decoupled_s0": 1.0,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 1.0,
+        "macro_s0": 0.9,
+        "effect_s1": 1.0,
+        "teacher": 1.0,
+        "sft3": 0.0,
+        "uniform_s0": 0.9,
+        "random": 0.0,
+        "uniform_s1": 1.0,
+        "decoupled_s2": 1.0,
+        "uniform_s2": 0.4,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.0,
+        "macro_s1": 1.0,
+        "uniform_mean": 0.7666666666666667,
+        "macro_mean": 0.6333333333333334,
+        "effect_mean": 0.5,
+        "decoupled_mean": 1.0
+      },
+      "cwmb:MountainCar-v0": {
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "macro_s0": 0.0,
+        "effect_s1": 0.0,
+        "teacher": 0.0,
+        "sft3": 0.0,
+        "uniform_s0": 0.0,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.0,
+        "macro_s1": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "minigrid:MiniGrid-UnlockPickup-v0": {
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "macro_s0": 0.0,
+        "effect_s1": 0.0,
+        "teacher": 0.5,
+        "sft3": 0.0,
+        "uniform_s0": 0.0,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.0,
+        "macro_s1": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "minigrid:MiniGrid-Fetch-6x6-N2-v0": {
+        "effect_s2": 0.7,
+        "decoupled_s0": 1.0,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 1.0,
+        "macro_s0": 0.3,
+        "effect_s1": 0.5,
+        "teacher": 0.8,
+        "sft3": 0.0,
+        "uniform_s0": 0.0,
+        "random": 0.2,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 1.0,
+        "uniform_s2": 0.8,
+        "macro_only_s0": 0.5,
+        "effect_s0": 0.4,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.8,
+        "macro_s1": 1.0,
+        "uniform_mean": 0.2666666666666667,
+        "macro_mean": 0.7,
+        "effect_mean": 0.5333333333333333,
+        "decoupled_mean": 1.0
+      },
+      "minigrid:MiniGrid-RedBlueDoors-6x6-v0": {
+        "effect_s2": 0.7,
+        "decoupled_s0": 0.7,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.6,
+        "macro_s0": 0.0,
+        "effect_s1": 0.3,
+        "teacher": 1.0,
+        "sft3": 0.0,
+        "uniform_s0": 0.7,
+        "random": 0.0,
+        "uniform_s1": 0.6,
+        "decoupled_s2": 0.0,
+        "uniform_s2": 0.5,
+        "macro_only_s0": 0.5,
+        "effect_s0": 0.7,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.6,
+        "macro_s1": 0.5,
+        "uniform_mean": 0.5999999999999999,
+        "macro_mean": 0.3666666666666667,
+        "effect_mean": 0.5666666666666667,
+        "decoupled_mean": 0.4333333333333333
+      },
+      "minigrid:MiniGrid-PutNear-6x6-N2-v0": {
+        "effect_s2": 0.2,
+        "decoupled_s0": 0.2,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.4,
+        "macro_s0": 0.2,
+        "effect_s1": 0.0,
+        "teacher": 0.4,
+        "sft3": 0.0,
+        "uniform_s0": 0.2,
+        "random": 0.0,
+        "uniform_s1": 0.2,
+        "decoupled_s2": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.1,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.1,
+        "macro_s1": 0.3,
+        "uniform_mean": 0.13333333333333333,
+        "macro_mean": 0.2,
+        "effect_mean": 0.1,
+        "decoupled_mean": 0.19999999999999998
+      },
+      "minigrid:BabyAI-OpenDoorsOrderN2-v0": {
+        "effect_s2": 0.4,
+        "decoupled_s0": 0.8,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.9,
+        "macro_s0": 1.0,
+        "effect_s1": 0.9,
+        "teacher": 1.0,
+        "sft3": 0.9,
+        "uniform_s0": 0.5,
+        "random": 0.0,
+        "uniform_s1": 0.9,
+        "decoupled_s2": 0.4,
+        "uniform_s2": 1.0,
+        "macro_only_s0": 0.5,
+        "effect_s0": 0.9,
+        "sft3_prec_opt": 0.8,
+        "macro_s2": 0.9,
+        "macro_s1": 0.5,
+        "uniform_mean": 0.8,
+        "macro_mean": 0.8,
+        "effect_mean": 0.7333333333333333,
+        "decoupled_mean": 0.7
+      },
+      "minigrid:BabyAI-GoToLocal-v0": {
+        "effect_s2": 0.9,
+        "decoupled_s0": 0.9,
+        "effect_field_s0": 0.4,
+        "decoupled_s1": 1.0,
+        "macro_s0": 0.8,
+        "effect_s1": 0.9,
+        "teacher": 0.3,
+        "sft3": 0.1,
+        "uniform_s0": 0.3,
+        "random": 0.2,
+        "uniform_s1": 0.5,
+        "decoupled_s2": 0.9,
+        "uniform_s2": 1.0,
+        "macro_only_s0": 0.6,
+        "effect_s0": 0.7,
+        "sft3_prec_opt": 0.3,
+        "macro_s2": 0.6,
+        "macro_s1": 0.9,
+        "uniform_mean": 0.5999999999999999,
+        "macro_mean": 0.7666666666666666,
+        "effect_mean": 0.8333333333333333,
+        "decoupled_mean": 0.9333333333333332
+      },
+      "minigrid:BabyAI-PickupLoc-v0": {
+        "effect_s2": 0.7,
+        "decoupled_s0": 0.2,
+        "effect_field_s0": 0.2,
+        "decoupled_s1": 0.9,
+        "macro_s0": 0.4,
+        "effect_s1": 0.6,
+        "teacher": 0.9,
+        "sft3": 0.9,
+        "uniform_s0": 0.1,
+        "random": 0.2,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 1.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.7,
+        "sft3_prec_opt": 0.9,
+        "macro_s2": 0.3,
+        "macro_s1": 0.6,
+        "uniform_mean": 0.03333333333333333,
+        "macro_mean": 0.4333333333333333,
+        "effect_mean": 0.6666666666666666,
+        "decoupled_mean": 0.7
+      },
+      "game:catch": {
+        "effect_s2": 0.7,
+        "decoupled_s0": 0.7,
+        "effect_field_s0": 0.4,
+        "decoupled_s1": 0.7,
+        "macro_s0": 0.6,
+        "effect_s1": 0.6,
+        "teacher": 0.7,
+        "sft3": 0.6,
+        "uniform_s0": 0.7,
+        "random": 0.3,
+        "uniform_s1": 0.4,
+        "decoupled_s2": 0.7,
+        "uniform_s2": 0.6,
+        "macro_only_s0": 0.6,
+        "effect_s0": 0.7,
+        "sft3_prec_opt": 0.7,
+        "macro_s2": 0.7,
+        "macro_s1": 0.6,
+        "uniform_mean": 0.5666666666666667,
+        "macro_mean": 0.6333333333333333,
+        "effect_mean": 0.6666666666666667,
+        "decoupled_mean": 0.7
+      },
+      "game:flappy": {
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "macro_s0": 0.0,
+        "effect_s1": 0.0,
+        "teacher": 0.1,
+        "sft3": 0.0,
+        "uniform_s0": 0.0,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.0,
+        "macro_s1": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "game:snake": {
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.7,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.7,
+        "macro_s0": 0.0,
+        "effect_s1": 0.7,
+        "teacher": 1.0,
+        "sft3": 0.0,
+        "uniform_s0": 0.0,
+        "random": 0.5,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "uniform_s2": 0.5,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.7,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 1.0,
+        "macro_s1": 0.5,
+        "uniform_mean": 0.16666666666666666,
+        "macro_mean": 0.5,
+        "effect_mean": 0.4666666666666667,
+        "decoupled_mean": 0.4666666666666667
+      },
+      "game:freeway": {
+        "effect_s2": 0.1,
+        "decoupled_s0": 0.0,
+        "effect_field_s0": 1.0,
+        "decoupled_s1": 0.1,
+        "macro_s0": 0.0,
+        "effect_s1": 0.0,
+        "teacher": 1.0,
+        "sft3": 0.0,
+        "uniform_s0": 0.6,
+        "random": 0.6,
+        "uniform_s1": 0.5,
+        "decoupled_s2": 0.7,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.7,
+        "effect_s0": 0.9,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.5,
+        "macro_s1": 0.0,
+        "uniform_mean": 0.3666666666666666,
+        "macro_mean": 0.16666666666666666,
+        "effect_mean": 0.33333333333333337,
+        "decoupled_mean": 0.2666666666666667
+      },
+      "cwmb:Acrobot-v1": {
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "macro_s0": 0.0,
+        "effect_s1": 0.0,
+        "teacher": 0.0,
+        "sft3": 0.0,
+        "uniform_s0": 0.0,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.0,
+        "macro_s1": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "minigrid:MiniGrid-DoorKey-6x6-v0": {
+        "effect_s2": 1.0,
+        "decoupled_s0": 0.3,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "macro_s0": 1.0,
+        "effect_s1": 0.0,
+        "teacher": 1.0,
+        "sft3": 1.0,
+        "uniform_s0": 0.0,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 1.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_s0": 1.0,
+        "sft3_prec_opt": 1.0,
+        "macro_s2": 0.0,
+        "macro_s1": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.33333333333333337,
+        "effect_mean": 0.6666666666666667,
+        "decoupled_mean": 0.4333333333333333
+      },
+      "minigrid:MiniGrid-Empty-Random-6x6-v0": {
+        "effect_s2": 1.0,
+        "decoupled_s0": 1.0,
+        "effect_field_s0": 1.0,
+        "decoupled_s1": 0.0,
+        "macro_s0": 1.0,
+        "effect_s1": 1.0,
+        "teacher": 1.0,
+        "sft3": 1.0,
+        "uniform_s0": 1.0,
+        "random": 0.3,
+        "uniform_s1": 1.0,
+        "decoupled_s2": 1.0,
+        "uniform_s2": 1.0,
+        "macro_only_s0": 1.0,
+        "effect_s0": 1.0,
+        "sft3_prec_opt": 1.0,
+        "macro_s2": 1.0,
+        "macro_s1": 0.0,
+        "uniform_mean": 1.0,
+        "macro_mean": 0.6666666666666667,
+        "effect_mean": 1.0,
+        "decoupled_mean": 0.6666666666666667
+      },
+      "minigrid:MiniGrid-LavaGapS5-v0": {
+        "effect_s2": 1.0,
+        "decoupled_s0": 1.0,
+        "effect_field_s0": 1.0,
+        "decoupled_s1": 1.0,
+        "macro_s0": 1.0,
+        "effect_s1": 0.5,
+        "teacher": 1.0,
+        "sft3": 1.0,
+        "uniform_s0": 0.0,
+        "random": 0.0,
+        "uniform_s1": 0.5,
+        "decoupled_s2": 1.0,
+        "uniform_s2": 1.0,
+        "macro_only_s0": 1.0,
+        "effect_s0": 1.0,
+        "sft3_prec_opt": 1.0,
+        "macro_s2": 1.0,
+        "macro_s1": 1.0,
+        "uniform_mean": 0.4999999999999999,
+        "macro_mean": 1.0,
+        "effect_mean": 0.8333333333333334,
+        "decoupled_mean": 1.0
+      },
+      "minigrid:MiniGrid-GoToObject-8x8-N2-v0": {
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.9,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 1.0,
+        "macro_s0": 0.1,
+        "effect_s1": 0.0,
+        "teacher": 0.7,
+        "sft3": 0.8,
+        "uniform_s0": 0.0,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 1.0,
+        "uniform_s2": 0.1,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.0,
+        "macro_s1": 0.1,
+        "uniform_mean": 0.03333333333333333,
+        "macro_mean": 0.06666666666666667,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.9666666666666666
+      },
+      "minigrid:MiniGrid-MultiRoom-N2-S4-v0": {
+        "effect_s2": 0.0,
+        "decoupled_s0": 1.0,
+        "effect_field_s0": 1.0,
+        "decoupled_s1": 0.0,
+        "macro_s0": 1.0,
+        "effect_s1": 0.0,
+        "teacher": 1.0,
+        "sft3": 1.0,
+        "uniform_s0": 1.0,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 1.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 1.0,
+        "effect_s0": 1.0,
+        "sft3_prec_opt": 1.0,
+        "macro_s2": 0.0,
+        "macro_s1": 0.0,
+        "uniform_mean": 0.33333333333333337,
+        "macro_mean": 0.33333333333333337,
+        "effect_mean": 0.33333333333333337,
+        "decoupled_mean": 0.6666666666666667
+      },
+      "minigrid:MiniGrid-ObstructedMaze-1Dlh-v0": {
+        "effect_s2": 0.0,
+        "decoupled_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "macro_s0": 0.0,
+        "effect_s1": 0.0,
+        "teacher": 0.0,
+        "sft3": 0.0,
+        "uniform_s0": 0.0,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.0,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.0,
+        "macro_s1": 0.0,
+        "uniform_mean": 0.0,
+        "macro_mean": 0.0,
+        "effect_mean": 0.0,
+        "decoupled_mean": 0.0
+      },
+      "minigrid:BabyAI-ActionObjDoor-v0": {
+        "effect_s2": 0.3,
+        "decoupled_s0": 0.9,
+        "effect_field_s0": 0.3,
+        "decoupled_s1": 0.7,
+        "macro_s0": 0.7,
+        "effect_s1": 0.6,
+        "teacher": 0.7,
+        "sft3": 0.3,
+        "uniform_s0": 0.7,
+        "random": 0.0,
+        "uniform_s1": 0.5,
+        "decoupled_s2": 0.0,
+        "uniform_s2": 0.7,
+        "macro_only_s0": 0.7,
+        "effect_s0": 0.7,
+        "sft3_prec_opt": 0.6,
+        "macro_s2": 0.3,
+        "macro_s1": 0.7,
+        "uniform_mean": 0.6333333333333333,
+        "macro_mean": 0.5666666666666667,
+        "effect_mean": 0.5333333333333333,
+        "decoupled_mean": 0.5333333333333333
+      },
+      "minigrid:BabyAI-FindObjS5-v0": {
+        "effect_s2": 0.6,
+        "decoupled_s0": 0.6,
+        "effect_field_s0": 0.2,
+        "decoupled_s1": 0.8,
+        "macro_s0": 0.2,
+        "effect_s1": 0.2,
+        "teacher": 0.8,
+        "sft3": 0.0,
+        "uniform_s0": 0.3,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.8,
+        "uniform_s2": 0.2,
+        "macro_only_s0": 0.3,
+        "effect_s0": 0.6,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.3,
+        "macro_s1": 0.1,
+        "uniform_mean": 0.16666666666666666,
+        "macro_mean": 0.2,
+        "effect_mean": 0.4666666666666667,
+        "decoupled_mean": 0.7333333333333333
+      },
+      "minigrid:BabyAI-GoToObjDoor-v0": {
+        "effect_s2": 0.6,
+        "decoupled_s0": 0.5,
+        "effect_field_s0": 0.6,
+        "decoupled_s1": 0.5,
+        "macro_s0": 0.7,
+        "effect_s1": 0.8,
+        "teacher": 1.0,
+        "sft3": 0.4,
+        "uniform_s0": 0.4,
+        "random": 0.2,
+        "uniform_s1": 0.7,
+        "decoupled_s2": 0.7,
+        "uniform_s2": 0.6,
+        "macro_only_s0": 0.5,
+        "effect_s0": 0.8,
+        "sft3_prec_opt": 0.3,
+        "macro_s2": 0.6,
+        "macro_s1": 0.3,
+        "uniform_mean": 0.5666666666666667,
+        "macro_mean": 0.5333333333333333,
+        "effect_mean": 0.7333333333333333,
+        "decoupled_mean": 0.5666666666666667
+      },
+      "minigrid:BabyAI-Pickup-v0": {
+        "effect_s2": 0.1,
+        "decoupled_s0": 0.2,
+        "effect_field_s0": 0.2,
+        "decoupled_s1": 0.2,
+        "macro_s0": 0.2,
+        "effect_s1": 0.1,
+        "teacher": 0.1,
+        "sft3": 0.4,
+        "uniform_s0": 0.2,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.2,
+        "uniform_s2": 0.5,
+        "macro_only_s0": 0.2,
+        "effect_s0": 0.2,
+        "sft3_prec_opt": 0.4,
+        "macro_s2": 0.2,
+        "macro_s1": 0.0,
+        "uniform_mean": 0.23333333333333334,
+        "macro_mean": 0.13333333333333333,
+        "effect_mean": 0.13333333333333333,
+        "decoupled_mean": 0.2
+      },
+      "minigrid:BabyAI-PutNextLocalS5N3-v0": {
+        "effect_s2": 0.1,
+        "decoupled_s0": 0.2,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.3,
+        "macro_s0": 0.1,
+        "effect_s1": 0.4,
+        "teacher": 0.3,
+        "sft3": 0.7,
+        "uniform_s0": 0.1,
+        "random": 0.1,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.0,
+        "uniform_s2": 0.0,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.3,
+        "sft3_prec_opt": 0.8,
+        "macro_s2": 0.0,
+        "macro_s1": 0.1,
+        "uniform_mean": 0.03333333333333333,
+        "macro_mean": 0.06666666666666667,
+        "effect_mean": 0.26666666666666666,
+        "decoupled_mean": 0.16666666666666666
+      },
+      "minigrid:BabyAI-OpenDoor-v0": {
+        "effect_s2": 0.6,
+        "decoupled_s0": 0.9,
+        "effect_field_s0": 0.8,
+        "decoupled_s1": 0.9,
+        "macro_s0": 0.8,
+        "effect_s1": 0.9,
+        "teacher": 1.0,
+        "sft3": 1.0,
+        "uniform_s0": 1.0,
+        "random": 0.1,
+        "uniform_s1": 0.8,
+        "decoupled_s2": 1.0,
+        "uniform_s2": 0.8,
+        "macro_only_s0": 0.9,
+        "effect_s0": 0.8,
+        "sft3_prec_opt": 0.9,
+        "macro_s2": 1.0,
+        "macro_s1": 0.8,
+        "uniform_mean": 0.8666666666666666,
+        "macro_mean": 0.8666666666666666,
+        "effect_mean": 0.7666666666666666,
+        "decoupled_mean": 0.9333333333333332
+      },
+      "minigrid:BabyAI-Unlock-v0": {
+        "effect_s2": 0.1,
+        "decoupled_s0": 0.0,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.0,
+        "macro_s0": 0.2,
+        "effect_s1": 0.0,
+        "teacher": 0.1,
+        "sft3": 0.0,
+        "uniform_s0": 0.0,
+        "random": 0.0,
+        "uniform_s1": 0.1,
+        "decoupled_s2": 0.1,
+        "uniform_s2": 0.1,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.1,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.0,
+        "macro_s1": 0.1,
+        "uniform_mean": 0.06666666666666667,
+        "macro_mean": 0.1,
+        "effect_mean": 0.06666666666666667,
+        "decoupled_mean": 0.03333333333333333
+      },
+      "minigrid:BabyAI-UnblockPickup-v0": {
+        "effect_s2": 0.1,
+        "decoupled_s0": 0.1,
+        "effect_field_s0": 0.0,
+        "decoupled_s1": 0.1,
+        "macro_s0": 0.1,
+        "effect_s1": 0.1,
+        "teacher": 0.1,
+        "sft3": 0.0,
+        "uniform_s0": 0.1,
+        "random": 0.0,
+        "uniform_s1": 0.0,
+        "decoupled_s2": 0.1,
+        "uniform_s2": 0.1,
+        "macro_only_s0": 0.0,
+        "effect_s0": 0.1,
+        "sft3_prec_opt": 0.0,
+        "macro_s2": 0.1,
+        "macro_s1": 0.1,
+        "uniform_mean": 0.06666666666666667,
+        "macro_mean": 0.1,
+        "effect_mean": 0.1,
+        "decoupled_mean": 0.1
+      }
+    },
+    "all": {
+      "n_env": 33,
+      "effect_s2": {
+        "mean": 0.3636,
+        "ci": [
+          0.2364,
+          0.4939
+        ]
+      },
+      "decoupled_s0": {
+        "mean": 0.4909,
+        "ci": [
+          0.3485,
+          0.6364
+        ]
+      },
+      "effect_field_s0": {
+        "mean": 0.2545,
+        "ci": [
+          0.1303,
+          0.3879
+        ]
+      },
+      "decoupled_s1": {
+        "mean": 0.4606,
+        "ci": [
+          0.3182,
+          0.603
+        ]
+      },
+      "macro_s0": {
+        "mean": 0.3879,
+        "ci": [
+          0.2545,
+          0.5273
+        ]
+      },
+      "effect_s1": {
+        "mean": 0.3667,
+        "ci": [
+          0.2333,
+          0.5061
+        ]
+      },
+      "teacher": {
+        "mean": 0.5788,
+        "ci": [
+          0.4364,
+          0.7182
+        ]
+      },
+      "sft3": {
+        "mean": 0.3485,
+        "ci": [
+          0.2121,
+          0.4909
+        ]
+      },
+      "uniform_s0": {
+        "mean": 0.3121,
+        "ci": [
+          0.1909,
+          0.4455
+        ]
+      },
+      "random": {
+        "mean": 0.1152,
+        "ci": [
+          0.0485,
+          0.197
+        ]
+      },
+      "uniform_s1": {
+        "mean": 0.2697,
+        "ci": [
+          0.1515,
+          0.4
+        ]
+      },
+      "decoupled_s2": {
+        "mean": 0.4576,
+        "ci": [
+          0.3061,
+          0.6091
+        ]
+      },
+      "uniform_s2": {
+        "mean": 0.3485,
+        "ci": [
+          0.2182,
+          0.4848
+        ]
+      },
+      "macro_only_s0": {
+        "mean": 0.3061,
+        "ci": [
+          0.1818,
+          0.4394
+        ]
+      },
+      "effect_s0": {
+        "mean": 0.4667,
+        "ci": [
+          0.3303,
+          0.6061
+        ]
+      },
+      "sft3_prec_opt": {
+        "mean": 0.3364,
+        "ci": [
+          0.2,
+          0.4788
+        ]
+      },
+      "macro_s2": {
+        "mean": 0.3182,
+        "ci": [
+          0.1939,
+          0.4515
+        ]
+      },
+      "macro_s1": {
+        "mean": 0.3515,
+        "ci": [
+          0.2242,
+          0.4848
+        ]
+      },
+      "uniform_mean": {
+        "mean": 0.3101,
+        "ci": [
+          0.204,
+          0.4283
+        ]
+      },
+      "macro_mean": {
+        "mean": 0.3525,
+        "ci": [
+          0.2515,
+          0.4586
+        ]
+      },
+      "effect_mean": {
+        "mean": 0.399,
+        "ci": [
+          0.2879,
+          0.5132
+        ]
+      },
+      "decoupled_mean": {
+        "mean": 0.4697,
+        "ci": [
+          0.3434,
+          0.596
+        ]
+      },
+      "decoupled_mean-sft3": {
+        "mean": 0.1212,
+        "ci": [
+          -0.0051,
+          0.2586
+        ]
+      },
+      "decoupled_mean-sft3_prec_opt": {
+        "mean": 0.1333,
+        "ci": [
+          -0.002,
+          0.2758
+        ]
+      },
+      "decoupled_mean-effect_mean": {
+        "mean": 0.0707,
+        "ci": [
+          -0.0061,
+          0.1586
+        ]
+      },
+      "decoupled_mean-uniform_mean": {
+        "mean": 0.1596,
+        "ci": [
+          0.0646,
+          0.2626
+        ]
+      }
+    },
+    "minigrid": {
+      "n_env": 21,
+      "effect_s2": {
+        "mean": 0.4333,
+        "ci": [
+          0.2762,
+          0.5952
+        ]
+      },
+      "decoupled_s0": {
+        "mean": 0.5429,
+        "ci": [
+          0.3762,
+          0.7095
+        ]
+      },
+      "effect_field_s0": {
+        "mean": 0.2714,
+        "ci": [
+          0.119,
+          0.4429
+        ]
+      },
+      "decoupled_s1": {
+        "mean": 0.4905,
+        "ci": [
+          0.3143,
+          0.6667
+        ]
+      },
+      "macro_s0": {
+        "mean": 0.4667,
+        "ci": [
+          0.3,
+          0.6381
+        ]
+      },
+      "effect_s1": {
+        "mean": 0.3714,
+        "ci": [
+          0.219,
+          0.5333
+        ]
+      },
+      "teacher": {
+        "mean": 0.6524,
+        "ci": [
+          0.4905,
+          0.8095
+        ]
+      },
+      "sft3": {
+        "mean": 0.4524,
+        "ci": [
+          0.2667,
+          0.6381
+        ]
+      },
+      "uniform_s0": {
+        "mean": 0.3143,
+        "ci": [
+          0.1667,
+          0.481
+        ]
+      },
+      "random": {
+        "mean": 0.0619,
+        "ci": [
+          0.019,
+          0.1144
+        ]
+      },
+      "uniform_s1": {
+        "mean": 0.2762,
+        "ci": [
+          0.1333,
+          0.4286
+        ]
+      },
+      "decoupled_s2": {
+        "mean": 0.5333,
+        "ci": [
+          0.3429,
+          0.7238
+        ]
+      },
+      "uniform_s2": {
+        "mean": 0.4,
+        "ci": [
+          0.2332,
+          0.5762
+        ]
+      },
+      "macro_only_s0": {
+        "mean": 0.3667,
+        "ci": [
+          0.2095,
+          0.5381
+        ]
+      },
+      "effect_s0": {
+        "mean": 0.5286,
+        "ci": [
+          0.3619,
+          0.6905
+        ]
+      },
+      "sft3_prec_opt": {
+        "mean": 0.4286,
+        "ci": [
+          0.2476,
+          0.6143
+        ]
+      },
+      "macro_s2": {
+        "mean": 0.3714,
+        "ci": [
+          0.2143,
+          0.5429
+        ]
+      },
+      "macro_s1": {
+        "mean": 0.3381,
+        "ci": [
+          0.1905,
+          0.5
+        ]
+      },
+      "uniform_mean": {
+        "mean": 0.3302,
+        "ci": [
+          0.2016,
+          0.4667
+        ]
+      },
+      "macro_mean": {
+        "mean": 0.3921,
+        "ci": [
+          0.2651,
+          0.5286
+        ]
+      },
+      "effect_mean": {
+        "mean": 0.4444,
+        "ci": [
+          0.3063,
+          0.5841
+        ]
+      },
+      "decoupled_mean": {
+        "mean": 0.5222,
+        "ci": [
+          0.3762,
+          0.6667
+        ]
+      },
+      "decoupled_mean-sft3": {
+        "mean": 0.0698,
+        "ci": [
+          -0.0984,
+          0.2524
+        ]
+      },
+      "decoupled_mean-sft3_prec_opt": {
+        "mean": 0.0937,
+        "ci": [
+          -0.0905,
+          0.2889
+        ]
+      },
+      "decoupled_mean-effect_mean": {
+        "mean": 0.0778,
+        "ci": [
+          -0.0317,
+          0.2032
+        ]
+      },
+      "decoupled_mean-uniform_mean": {
+        "mean": 0.1921,
+        "ci": [
+          0.0571,
+          0.3365
+        ]
+      }
+    },
+    "arcade": {
+      "n_env": 7,
+      "effect_s2": {
+        "mean": 0.3429,
+        "ci": [
+          0.0857,
+          0.6286
+        ]
+      },
+      "decoupled_s0": {
+        "mean": 0.5429,
+        "ci": [
+          0.2429,
+          0.8286
+        ]
+      },
+      "effect_field_s0": {
+        "mean": 0.3857,
+        "ci": [
+          0.0857,
+          0.7143
+        ]
+      },
+      "decoupled_s1": {
+        "mean": 0.5571,
+        "ci": [
+          0.2571,
+          0.8429
+        ]
+      },
+      "macro_s0": {
+        "mean": 0.3,
+        "ci": [
+          0.0571,
+          0.5857
+        ]
+      },
+      "effect_s1": {
+        "mean": 0.4714,
+        "ci": [
+          0.1429,
+          0.7857
+        ]
+      },
+      "teacher": {
+        "mean": 0.6286,
+        "ci": [
+          0.3286,
+          0.9
+        ]
+      },
+      "sft3": {
+        "mean": 0.2857,
+        "ci": [
+          0.0429,
+          0.5714
+        ]
+      },
+      "uniform_s0": {
+        "mean": 0.4,
+        "ci": [
+          0.1429,
+          0.6857
+        ]
+      },
+      "random": {
+        "mean": 0.3571,
+        "ci": [
+          0.1286,
+          0.6143
+        ]
+      },
+      "uniform_s1": {
+        "mean": 0.3,
+        "ci": [
+          0.0714,
+          0.5714
+        ]
+      },
+      "decoupled_s2": {
+        "mean": 0.4143,
+        "ci": [
+          0.1429,
+          0.7
+        ]
+      },
+      "uniform_s2": {
+        "mean": 0.3857,
+        "ci": [
+          0.1286,
+          0.6571
+        ]
+      },
+      "macro_only_s0": {
+        "mean": 0.3429,
+        "ci": [
+          0.0714,
+          0.6429
+        ]
+      },
+      "effect_s0": {
+        "mean": 0.6143,
+        "ci": [
+          0.2857,
+          0.9143
+        ]
+      },
+      "sft3_prec_opt": {
+        "mean": 0.3,
+        "ci": [
+          0.0429,
+          0.6
+        ]
+      },
+      "macro_s2": {
+        "mean": 0.3857,
+        "ci": [
+          0.1286,
+          0.6714
+        ]
+      },
+      "macro_s1": {
+        "mean": 0.5,
+        "ci": [
+          0.2143,
+          0.7857
+        ]
+      },
+      "uniform_mean": {
+        "mean": 0.3619,
+        "ci": [
+          0.1524,
+          0.6143
+        ]
+      },
+      "macro_mean": {
+        "mean": 0.3952,
+        "ci": [
+          0.2143,
+          0.5667
+        ]
+      },
+      "effect_mean": {
+        "mean": 0.4762,
+        "ci": [
+          0.2429,
+          0.719
+        ]
+      },
+      "decoupled_mean": {
+        "mean": 0.5048,
+        "ci": [
+          0.2714,
+          0.7381
+        ]
+      },
+      "decoupled_mean-sft3": {
+        "mean": 0.219,
+        "ci": [
+          0.0381,
+          0.4048
+        ]
+      },
+      "decoupled_mean-sft3_prec_opt": {
+        "mean": 0.2048,
+        "ci": [
+          0.0238,
+          0.4
+        ]
+      },
+      "decoupled_mean-effect_mean": {
+        "mean": 0.0286,
+        "ci": [
+          -0.0381,
+          0.1381
+        ]
+      },
+      "decoupled_mean-uniform_mean": {
+        "mean": 0.1429,
+        "ci": [
+          -0.0143,
+          0.3286
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# Unified evaluation contract. Every method is evaluated under these settings so
+# that returns are comparable across methods (the reward is already the same; the
+# only thing this fixes is the rollout budget).
+#
+# horizon: "native" -> run each episode until the environment itself signals done
+#   (dm_control 1000 steps, MiniGrid grid limit, Meta-World 500, ALE game over,
+#    Crafter death/limit). `safety_cap` only bounds runaway episodes; it is not a
+#   training/eval horizon and must be >= every env's native limit.
+#
+# The same `episodes` and `seed` are used by every method on every env.
+horizon: native
+episodes: 10
+seed: 0
+safety_cap:
+  dmc: 1000
+  minigrid: 2500
+  metaworld: 500
+  atari: 27000
+  crafter: 10000

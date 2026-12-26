@@ -1,0 +1,32 @@
+# Pre-registered held-out suite `fresh10` (codewm_rl/probe_envs.py: FRESH10_ENVS).
+# Frozen on 2026-12-12 (HKT), before any plannability-reward training or selection
+# changes. No model has been probed, selected, or evaluated on these envs.
+frozen: 2026-12-12
+envs:
+  - BabyAI-GoToRedBallGrey-v0
+  - BabyAI-GoToLocalS6N4-v0
+  - BabyAI-GoToObjS6-v1
+  - BabyAI-PickupDist-v0
+  - BabyAI-OpenRedDoor-v0
+  - BabyAI-OpenDoorColor-v0
+  - BabyAI-OpenTwoDoors-v0
+  - BabyAI-UnlockLocal-v0
+  - BabyAI-KeyInBox-v0
+  - BabyAI-PutNextS5N2-v0
+disjoint_from: [split.yaml coldstart, rl, rl_val, test, dev14, test16, confirm6, cwmb9, probe6]
+protocol:
+  touch_only_after: method, reward weights, checkpoint, and selection rule are fixed on training envs + dev14
+  synthesis: k=4 best-of-N x 4 repair turns per phase (16 + 16 calls), 3 training seeds per arm
+  seeds: T_fit = first 8 of seeds 0-39; closed-loop eval = seeds 40-49; max_steps 80
+  selection: one rule per arm, fixed in advance (the rule chosen on dev14), no per-env tuning
+  arms: [SFT, CodeWM-RL (effect GRPO, decoupled), + plannability reward (decoupled), matched no-plan-reward control (decoupled)]
+  primary_metric: mean closed-loop success over the 10 envs, 3-seed mean, two-stage paired bootstrap vs SFT
+  report: all arms, all envs, including negative results
+# Decision rules for the plannability-reward arm, fixed before any dev14 result of it exists.
+decisions:
+  training: effect GRPO config of abl_effect_s{0,1,2} + --plan-reward-weight 0.3 --plan-stream-prob 0.3, refs runs/v2/plan_refs/sft3_train.json (10 coldstart/rl envs)
+  control: identical with --plan-reward-weight 0 (same task stream, plannability logged only)
+  aborted: a first version without the stream (refs on 5 envs) was stopped at ~50 steps because no group had any plannability spread
+  weight: w=0.3 only (no weight sweep)
+  selector: each arm (SFT, CodeWM-RL, plannability arm) uses the selector in {mean, effect, effect_prec_opt} with the highest dev14 3-seed mean
+  fresh10_probes: SFT (pysft3_fresh10), decoupled_effect_s{0,1,2}, decoupled_plan_w03_p03_s{0,1,2}, decoupled_plan_w0_p03_s{0,1,2}; all at k=4, run once

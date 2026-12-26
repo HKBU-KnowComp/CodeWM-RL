@@ -1,0 +1,399 @@
+meta:
+  version: 2
+  note: FULL standard task sets, partitioned disjointly (seed 0). Synthetic dynamics
+    are TRAINING-ONLY augmentation and are never evaluated.
+  seed_policy:
+    coldstart: seeds 0-79
+    rl: seeds 80-159
+    test: seeds 160-255
+  counts:
+    coldstart:
+      dmc: 25
+      atari: 52
+      minigrid: 38
+      metaworld: 25
+    rl:
+      dmc: 15
+      atari: 31
+      minigrid: 22
+      metaworld: 15
+    test:
+      dmc: 11
+      atari: 21
+      minigrid: 16
+      metaworld: 10
+benchmarks:
+  dmc:
+    suite: dm_control
+    obs:
+    - proprio
+    - pixel
+    action: continuous
+  atari:
+    suite: ale_py
+    roms: roms/ale
+    obs: pixel
+    action: discrete
+  minigrid:
+    suite: minigrid
+    obs:
+    - pixel
+    - symbolic
+    action: discrete
+  metaworld:
+    suite: metaworld
+    obs: state
+    action: continuous
+  crafter:
+    suite: crafter
+    obs: pixel
+    action: discrete
+splits:
+  coldstart:
+    dmc:
+    - acrobot_swingup
+    - acrobot_swingup_sparse
+    - cartpole_balance_sparse
+    - cartpole_swingup
+    - cartpole_three_poles
+    - dog_run
+    - dog_stand
+    - dog_walk
+    - finger_spin
+    - finger_turn_hard
+    - hopper_hop
+    - humanoid_stand
+    - humanoid_walk
+    - manipulator_insert_ball
+    - manipulator_insert_peg
+    - pendulum_swingup
+    - quadruped_escape
+    - quadruped_fetch
+    - quadruped_run
+    - quadruped_walk
+    - reacher_easy
+    - reacher_hard
+    - walker_stand
+    - walker_walk
+    atari:
+    - Alien
+    - Amidar
+    - Assault
+    - Asteroids
+    - Atlantis2
+    - BankHeist
+    - BeamRider
+    - Berzerk
+    - Blackjack
+    - Bowling
+    - Carnival
+    - Casino
+    - Centipede
+    - ChopperCommand
+    - CrazyClimber
+    - Crossbow
+    - DonkeyKong
+    - DoubleDunk
+    - Earthworld
+    - Et
+    - FishingDerby
+    - Freeway
+    - Gopher
+    - Hangman
+    - HauntedHouse
+    - IceHockey
+    - Jamesbond
+    - Klax
+    - KungFuMaster
+    - LaserGates
+    - LostLuggage
+    - MrDo
+    - Pacman
+    - Pitfall
+    - Pitfall2
+    - Pooyan
+    - RoadRunner
+    - Seaquest
+    - Solaris
+    - SpaceWar
+    - StarGunner
+    - Tennis
+    - Tetris
+    - TimePilot
+    - Trondead
+    - Turmoil
+    - Venture
+    - VideoCheckers
+    - VideoCube
+    - WizardOfWor
+    - YarsRevenge
+    - Zaxxon
+    minigrid:
+    - MiniGrid-BlockedUnlockPickup-v0
+    - MiniGrid-DistShift1-v0
+    - MiniGrid-DistShift2-v0
+    - MiniGrid-DoorKey-16x16-v0
+    - MiniGrid-Dynamic-Obstacles-16x16-v0
+    - MiniGrid-Dynamic-Obstacles-8x8-v0
+    - MiniGrid-Dynamic-Obstacles-Random-5x5-v0
+    - MiniGrid-Dynamic-Obstacles-Random-6x6-v0
+    - MiniGrid-Empty-5x5-v0
+    - MiniGrid-Empty-6x6-v0
+    - MiniGrid-GoToDoor-5x5-v0
+    - MiniGrid-GoToDoor-6x6-v0
+    - MiniGrid-GoToDoor-8x8-v0
+    - MiniGrid-GoToObject-6x6-N2-v0
+    - MiniGrid-KeyCorridorS3R1-v0
+    - MiniGrid-KeyCorridorS3R2-v0
+    - MiniGrid-KeyCorridorS4R3-v0
+    - MiniGrid-KeyCorridorS5R3-v0
+    - MiniGrid-LavaCrossingS9N2-v0
+    - MiniGrid-LavaCrossingS9N3-v0
+    - MiniGrid-LavaGapS7-v0
+    - MiniGrid-LockedRoom-v0
+    - MiniGrid-MemoryS11-v0
+    - MiniGrid-MemoryS13Random-v0
+    - MiniGrid-MemoryS9-v0
+    - MiniGrid-MultiRoom-N4-S5-v1
+    - MiniGrid-ObstructedMaze-1Dl-v0
+    - MiniGrid-ObstructedMaze-1Dlhb-v0
+    - MiniGrid-ObstructedMaze-1Q-v0
+    - MiniGrid-ObstructedMaze-1Q-v1
+    - MiniGrid-ObstructedMaze-2Dlh-v0
+    - MiniGrid-ObstructedMaze-2Dlhb-v1
+    - MiniGrid-ObstructedMaze-Full-v0
+    - MiniGrid-PutNear-8x8-N3-v0
+    - MiniGrid-SimpleCrossingS11N5-v0
+    - MiniGrid-SimpleCrossingS9N2-v0
+    - MiniGrid-SimpleCrossingS9N3-v0
+    - MiniGrid-Unlock-v0
+    metaworld:
+    - assembly-v3
+    - basketball-v3
+    - box-close-v3
+    - button-press-topdown-wall-v3
+    - button-press-wall-v3
+    - coffee-pull-v3
+    - coffee-push-v3
+    - dial-turn-v3
+    - disassemble-v3
+    - door-lock-v3
+    - door-open-v3
+    - faucet-open-v3
+    - hammer-v3
+    - handle-press-side-v3
+    - lever-pull-v3
+    - peg-insert-side-v3
+    - plate-slide-back-side-v3
+    - plate-slide-back-v3
+    - plate-slide-v3
+    - push-v3
+    - reach-v3
+    - soccer-v3
+    - sweep-into-v3
+    - sweep-v3
+    - window-open-v3
+    crafter: []
+  rl:
+    dmc:
+    - cartpole_balance
+    - cartpole_swingup_sparse
+    - cartpole_two_poles
+    - cheetah_run
+    - dog_fetch
+    - dog_trot
+    - fish_swim
+    - hopper_stand
+    - humanoid_CMU_stand
+    - point_mass_easy
+    - point_mass_hard
+    - stacker_stack_2
+    - stacker_stack_4
+    - swimmer_swimmer15
+    - swimmer_swimmer6
+    atari:
+    - Adventure
+    - AirRaid
+    - Atlantis
+    - Backgammon
+    - BasicMath
+    - Breakout
+    - Darkchambers
+    - Defender
+    - ElevatorAction
+    - Frostbite
+    - Galaxian
+    - Gravitar
+    - HumanCannonball
+    - Kaboom
+    - KeystoneKapers
+    - Koolaid
+    - Krull
+    - MarioBros
+    - Othello
+    - Pong
+    - PrivateEye
+    - Riverraid
+    - Robotank
+    - Skiing
+    - SpaceInvaders
+    - Superman
+    - Surround
+    - Tutankham
+    - UpNDown
+    - VideoPinball
+    - WordZapper
+    minigrid:
+    - MiniGrid-DoorKey-5x5-v0
+    - MiniGrid-DoorKey-8x8-v0
+    - MiniGrid-Dynamic-Obstacles-6x6-v0
+    - MiniGrid-Empty-16x16-v0
+    - MiniGrid-Empty-8x8-v0
+    - MiniGrid-Fetch-5x5-N2-v0
+    - MiniGrid-Fetch-6x6-N2-v0
+    - MiniGrid-Fetch-8x8-N3-v0
+    - MiniGrid-FourRooms-v0
+    - MiniGrid-KeyCorridorS3R3-v0
+    - MiniGrid-LavaCrossingS11N5-v0
+    - MiniGrid-LavaCrossingS9N1-v0
+    - MiniGrid-LavaGapS6-v0
+    - MiniGrid-MemoryS13-v0
+    - MiniGrid-MemoryS7-v0
+    - MiniGrid-ObstructedMaze-2Dl-v0
+    - MiniGrid-ObstructedMaze-2Dlhb-v0
+    - MiniGrid-PutNear-6x6-N2-v0
+    - MiniGrid-RedBlueDoors-6x6-v0
+    - MiniGrid-RedBlueDoors-8x8-v0
+    - MiniGrid-SimpleCrossingS9N1-v0
+    - MiniGrid-UnlockPickup-v0
+    metaworld:
+    - button-press-topdown-v3
+    - button-press-v3
+    - coffee-button-v3
+    - door-close-v3
+    - drawer-close-v3
+    - drawer-open-v3
+    - hand-insert-v3
+    - peg-unplug-side-v3
+    - plate-slide-side-v3
+    - push-back-v3
+    - push-wall-v3
+    - reach-wall-v3
+    - shelf-place-v3
+    - stick-pull-v3
+    - stick-push-v3
+    crafter:
+    - crafter_reward
+  rl_val:
+    dmc:
+    - cartpole_balance
+    - dog_fetch
+    - humanoid_CMU_stand
+    - stacker_stack_4
+    atari:
+    - Adventure
+    - BasicMath
+    - ElevatorAction
+    - HumanCannonball
+    - Krull
+    - PrivateEye
+    - SpaceInvaders
+    - UpNDown
+    minigrid:
+    - MiniGrid-DoorKey-5x5-v0
+    - MiniGrid-Empty-8x8-v0
+    - MiniGrid-FourRooms-v0
+    - MiniGrid-LavaGapS6-v0
+    - MiniGrid-ObstructedMaze-2Dlhb-v0
+    - MiniGrid-SimpleCrossingS9N1-v0
+    metaworld:
+    - button-press-topdown-v3
+    - drawer-close-v3
+    - plate-slide-side-v3
+    - shelf-place-v3
+    crafter:
+    - crafter_reward
+  test:
+    dmc:
+    - ball_in_cup_catch
+    - finger_turn_easy
+    - fish_upright
+    - humanoid_CMU_run
+    - humanoid_CMU_walk
+    - humanoid_run
+    - humanoid_run_pure_state
+    - manipulator_bring_ball
+    - manipulator_bring_peg
+    - walker_run
+    atari:
+    - Asterix
+    - BattleZone
+    - Boxing
+    - DemonAttack
+    - Enduro
+    - Entombed
+    - FlagCapture
+    - Frogger
+    - Hero
+    - JourneyEscape
+    - Kangaroo
+    - KingKong
+    - MiniatureGolf
+    - MontezumaRevenge
+    - MsPacman
+    - NameThisGame
+    - Phoenix
+    - Qbert
+    - SirLancelot
+    - TicTacToe3D
+    - VideoChess
+    minigrid:
+    - MiniGrid-DoorKey-6x6-v0
+    - MiniGrid-Dynamic-Obstacles-5x5-v0
+    - MiniGrid-Empty-Random-5x5-v0
+    - MiniGrid-Empty-Random-6x6-v0
+    - MiniGrid-GoToObject-8x8-N2-v0
+    - MiniGrid-KeyCorridorS6R3-v0
+    - MiniGrid-LavaGapS5-v0
+    - MiniGrid-MemoryS17Random-v0
+    - MiniGrid-MultiRoom-N2-S4-v0
+    - MiniGrid-MultiRoom-N4-S5-v0
+    - MiniGrid-MultiRoom-N6-v0
+    - MiniGrid-ObstructedMaze-1Dlh-v0
+    - MiniGrid-ObstructedMaze-2Q-v0
+    - MiniGrid-ObstructedMaze-2Q-v1
+    - MiniGrid-ObstructedMaze-Full-v1
+    - MiniGrid-Playground-v0
+    metaworld:
+    - bin-picking-v3
+    - door-unlock-v3
+    - faucet-close-v3
+    - handle-press-v3
+    - handle-pull-side-v3
+    - handle-pull-v3
+    - pick-out-of-hole-v3
+    - pick-place-v3
+    - pick-place-wall-v3
+    - window-close-v3
+    crafter:
+    - crafter_noreward
+training_only_augmentation:
+  synthetic_dynamics: true
+  sources:
+  - random_ode_systems
+  - random_gridworlds
+  - random_mazes
+evaluation:
+  model_metrics:
+  - compile_ok
+  - next_match
+  - reward_match
+  control_metrics:
+  - episodic_return
+  - return_vs_env_steps
+  efficiency_metrics:
+  - env_steps_to_threshold
+  - vlm_calls_per_step
+  baselines:
+  - random
+  - dreamerv3_official

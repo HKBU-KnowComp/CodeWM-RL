@@ -1,0 +1,58 @@
+# Teacher API config for Stage A distillation (CodeWM-RL).
+# Secrets live in .env; this file is safe to commit.
+
+provider: deepseek
+base_url: https://api.deepseek.com
+
+# Official DeepSeek-V4.1-Flash via model id `deepseek-flash`.
+# Native vision + tool calling + 1M context. Stronger than Qwen3-VL-30B.
+#
+# Pricing (USD / 1M tokens, official docs, peak/off-peak):
+#   input cache hit:  $0.003 off-peak / $0.006 peak
+#   input cache miss: $0.15  off-peak / $0.30  peak
+#   output:           $0.60  off-peak / $1.20  peak
+# Off-peak = 50% of peak. Prefill-heavy agent loops benefit a lot from cache hits.
+# Note: deepseek-v4-pro has NO vision; from 2026-09-14 04:00 UTC it routes to Flash anyway.
+teacher:
+  profile: value
+  provider: deepseek
+  model: deepseek-flash
+  max_tokens: 8192
+  temperature: 0.4
+
+# Same backbone; use higher reasoning effort in the client for hard traces.
+teacher_quality:
+  profile: quality
+  provider: deepseek
+  model: deepseek-flash
+  max_tokens: 16384
+  temperature: 0.3
+  reasoning_effort: high
+
+# Optional cheap open-model triage on DeepInfra (not default).
+teacher_budget:
+  profile: budget
+  provider: deepinfra
+  model: google/gemma-4-26B-A4B-it
+  max_tokens: 2048
+  temperature: 0.4
+
+# Code-only revise (no pixels needed) - same Flash model is fine/cheap.
+code_reviser:
+  provider: deepseek
+  model: deepseek-flash
+  max_tokens: 8192
+  temperature: 0.2
+
+budget:
+  soft_cap_usd: 3000
+  hard_cap_usd: 5000
+  notes: >
+    Prefer deepseek-flash for all multimodal teacher traces. Run bulk
+    distillation in off-peak windows when possible. Keep system/tool
+    prefixes stable for cache hits. Subsample DMC frames and use
+    detail=low / compact images; image tokens dominate cost.
+
+sampling:
+  max_tool_rounds: 32
+  image_detail: low

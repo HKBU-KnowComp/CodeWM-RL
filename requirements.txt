@@ -1,0 +1,24 @@
+# Core & verifier
+numpy>=1.24.0
+scipy>=1.10.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Environments
+gymnasium>=0.29.0
+minigrid>=2.3.0
+
+# Training & local model inference
+torch>=2.1.0
+transformers>=4.46.0
+peft>=0.13.0
+accelerate>=0.34.0
+
+# Teacher API client (optional, for zero-shot teacher & distillation)
+openai>=1.40.0
+
+# Paper figures & analysis
+matplotlib>=3.8.0
+
+# Testing
+pytest>=7.4.0

@@ -1,0 +1,2564 @@
+{
+  "summary": {
+    "train": {
+      "n_buffers": 63,
+      "frac_effective": 0.0875,
+      "uniform_noop": 0.7577,
+      "uniform_pickup_only": 0.7745,
+      "uniform_dense_gap_noop": 0.0423,
+      "macro_noop": 0.7336,
+      "macro_pickup_only": 0.758,
+      "macro_dense_gap_noop": 0.0664,
+      "macro_only_noop": 0.6974,
+      "macro_only_pickup_only": 0.7329,
+      "macro_only_dense_gap_noop": 0.1026,
+      "effect_field_noop": 0.6806,
+      "effect_field_pickup_only": 0.7201,
+      "effect_field_dense_gap_noop": 0.1194,
+      "effect_noop": 0.6397,
+      "effect_pickup_only": 0.6912,
+      "effect_dense_gap_noop": 0.1603
+    },
+    "dev14": {
+      "n_buffers": 7,
+      "frac_effective": 0.1158,
+      "uniform_noop": 0.7435,
+      "uniform_pickup_only": 0.799,
+      "uniform_dense_gap_noop": 0.0565,
+      "macro_noop": 0.7223,
+      "macro_pickup_only": 0.7855,
+      "macro_dense_gap_noop": 0.0777,
+      "macro_only_noop": 0.6886,
+      "macro_only_pickup_only": 0.7645,
+      "macro_only_dense_gap_noop": 0.1114,
+      "effect_field_noop": 0.6922,
+      "effect_field_pickup_only": 0.7613,
+      "effect_field_dense_gap_noop": 0.1078,
+      "effect_noop": 0.6585,
+      "effect_pickup_only": 0.7389,
+      "effect_dense_gap_noop": 0.1415
+    }
+  },
+  "buffers": {
+    "minigrid:MiniGrid-BlockedUnlockPickup-v0@s0": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2891,
+      "frac_effective": 0.1187,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.741,
+        "pickup_only": 0.7692,
+        "dense_gap_noop": 0.059
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7169,
+        "pickup_only": 0.7568,
+        "dense_gap_noop": 0.0831
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6794,
+        "pickup_only": 0.7375,
+        "dense_gap_noop": 0.1206
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.656,
+        "pickup_only": 0.7052,
+        "dense_gap_noop": 0.144
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-BlockedUnlockPickup-v0@s16": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2656,
+      "frac_effective": 0.1016,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7494,
+        "pickup_only": 0.7752,
+        "dense_gap_noop": 0.0506
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7258,
+        "pickup_only": 0.762,
+        "dense_gap_noop": 0.0742
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6898,
+        "pickup_only": 0.7422,
+        "dense_gap_noop": 0.1102
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.657,
+        "pickup_only": 0.7059,
+        "dense_gap_noop": 0.143
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-BlockedUnlockPickup-v0@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2812,
+      "frac_effective": 0.1,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.75,
+        "pickup_only": 0.7773,
+        "dense_gap_noop": 0.05
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7326,
+        "pickup_only": 0.7722,
+        "dense_gap_noop": 0.0674
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.705,
+        "pickup_only": 0.7633,
+        "dense_gap_noop": 0.095
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6933,
+        "pickup_only": 0.747,
+        "dense_gap_noop": 0.1067
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.66,
+        "pickup_only": 0.73,
+        "dense_gap_noop": 0.14
+      }
+    },
+    "minigrid:MiniGrid-DoorKey-16x16-v0@s0": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.1984,
+      "frac_effective": 0.0547,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.773,
+        "pickup_only": 0.7855,
+        "dense_gap_noop": 0.027
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7469,
+        "pickup_only": 0.7711,
+        "dense_gap_noop": 0.0531
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7096,
+        "pickup_only": 0.7507,
+        "dense_gap_noop": 0.0904
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6602,
+        "pickup_only": 0.7073,
+        "dense_gap_noop": 0.1398
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-DoorKey-16x16-v0@s16": {
+      "split": "train",
+      "n": 583,
+      "frac_interact": 0.211,
+      "frac_effective": 0.072,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7643,
+        "pickup_only": 0.7815,
+        "dense_gap_noop": 0.0357
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7337,
+        "pickup_only": 0.76,
+        "dense_gap_noop": 0.0663
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6895,
+        "pickup_only": 0.7295,
+        "dense_gap_noop": 0.1105
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6591,
+        "pickup_only": 0.7068,
+        "dense_gap_noop": 0.1409
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-DoorKey-16x16-v0@s32": {
+      "split": "train",
+      "n": 624,
+      "frac_interact": 0.2083,
+      "frac_effective": 0.0593,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7707,
+        "pickup_only": 0.7835,
+        "dense_gap_noop": 0.0293
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7458,
+        "pickup_only": 0.7682,
+        "dense_gap_noop": 0.0542
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.71,
+        "pickup_only": 0.7463,
+        "dense_gap_noop": 0.09
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6599,
+        "pickup_only": 0.7071,
+        "dense_gap_noop": 0.1401
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-GoToDoor-5x5-v0@s0": {
+      "split": "train",
+      "n": 48,
+      "frac_interact": 0.1667,
+      "frac_effective": 0.125,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7417,
+        "pickup_only": 0.7417,
+        "dense_gap_noop": 0.0583
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7266,
+        "pickup_only": 0.7266,
+        "dense_gap_noop": 0.0734
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7,
+        "pickup_only": 0.7,
+        "dense_gap_noop": 0.1
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7319,
+        "pickup_only": 0.7319,
+        "dense_gap_noop": 0.0681
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7125,
+        "pickup_only": 0.7125,
+        "dense_gap_noop": 0.0875
+      }
+    },
+    "minigrid:MiniGrid-GoToDoor-5x5-v0@s16": {
+      "split": "train",
+      "n": 30,
+      "frac_interact": 0.1333,
+      "frac_effective": 0.1,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7533,
+        "pickup_only": 0.7533,
+        "dense_gap_noop": 0.0467
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7256,
+        "pickup_only": 0.7256,
+        "dense_gap_noop": 0.0744
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6833,
+        "pickup_only": 0.6833,
+        "dense_gap_noop": 0.1167
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7241,
+        "pickup_only": 0.7241,
+        "dense_gap_noop": 0.0759
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7,
+        "pickup_only": 0.7,
+        "dense_gap_noop": 0.1
+      }
+    },
+    "minigrid:MiniGrid-GoToDoor-5x5-v0@s32": {
+      "split": "train",
+      "n": 30,
+      "frac_interact": 0.1667,
+      "frac_effective": 0.1333,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7378,
+        "pickup_only": 0.7378,
+        "dense_gap_noop": 0.0622
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7194,
+        "pickup_only": 0.7194,
+        "dense_gap_noop": 0.0806
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.688,
+        "pickup_only": 0.688,
+        "dense_gap_noop": 0.112
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7107,
+        "pickup_only": 0.7107,
+        "dense_gap_noop": 0.0893
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6833,
+        "pickup_only": 0.6833,
+        "dense_gap_noop": 0.1167
+      }
+    },
+    "minigrid:MiniGrid-GoToDoor-6x6-v0@s0": {
+      "split": "train",
+      "n": 39,
+      "frac_interact": 0.1282,
+      "frac_effective": 0.1026,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7521,
+        "pickup_only": 0.7521,
+        "dense_gap_noop": 0.0479
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7269,
+        "pickup_only": 0.7269,
+        "dense_gap_noop": 0.0731
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.688,
+        "pickup_only": 0.688,
+        "dense_gap_noop": 0.112
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7121,
+        "pickup_only": 0.7121,
+        "dense_gap_noop": 0.0879
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6833,
+        "pickup_only": 0.6833,
+        "dense_gap_noop": 0.1167
+      }
+    },
+    "minigrid:MiniGrid-GoToDoor-6x6-v0@s16": {
+      "split": "train",
+      "n": 37,
+      "frac_interact": 0.0811,
+      "frac_effective": 0.0541,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7748,
+        "pickup_only": 0.7748,
+        "dense_gap_noop": 0.0252
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7368,
+        "pickup_only": 0.7368,
+        "dense_gap_noop": 0.0632
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6833,
+        "pickup_only": 0.6833,
+        "dense_gap_noop": 0.1167
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7143,
+        "pickup_only": 0.7143,
+        "dense_gap_noop": 0.0857
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6833,
+        "pickup_only": 0.6833,
+        "dense_gap_noop": 0.1167
+      }
+    },
+    "minigrid:MiniGrid-GoToDoor-6x6-v0@s32": {
+      "split": "train",
+      "n": 38,
+      "frac_interact": 0.1316,
+      "frac_effective": 0.1053,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7509,
+        "pickup_only": 0.7509,
+        "dense_gap_noop": 0.0491
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7243,
+        "pickup_only": 0.7243,
+        "dense_gap_noop": 0.0757
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6833,
+        "pickup_only": 0.6833,
+        "dense_gap_noop": 0.1167
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7239,
+        "pickup_only": 0.7239,
+        "dense_gap_noop": 0.0761
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7,
+        "pickup_only": 0.7,
+        "dense_gap_noop": 0.1
+      }
+    },
+    "minigrid:MiniGrid-GoToDoor-8x8-v0@s0": {
+      "split": "train",
+      "n": 54,
+      "frac_interact": 0.1296,
+      "frac_effective": 0.0556,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7741,
+        "pickup_only": 0.7741,
+        "dense_gap_noop": 0.0259
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7614,
+        "pickup_only": 0.7614,
+        "dense_gap_noop": 0.0386
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7417,
+        "pickup_only": 0.7417,
+        "dense_gap_noop": 0.0583
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7261,
+        "pickup_only": 0.7261,
+        "dense_gap_noop": 0.0739
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7,
+        "pickup_only": 0.7,
+        "dense_gap_noop": 0.1
+      }
+    },
+    "minigrid:MiniGrid-GoToDoor-8x8-v0@s16": {
+      "split": "train",
+      "n": 45,
+      "frac_interact": 0.1333,
+      "frac_effective": 0.0444,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7793,
+        "pickup_only": 0.7793,
+        "dense_gap_noop": 0.0207
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7606,
+        "pickup_only": 0.7606,
+        "dense_gap_noop": 0.0394
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7333,
+        "pickup_only": 0.7333,
+        "dense_gap_noop": 0.0667
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7355,
+        "pickup_only": 0.7355,
+        "dense_gap_noop": 0.0645
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7125,
+        "pickup_only": 0.7125,
+        "dense_gap_noop": 0.0875
+      }
+    },
+    "minigrid:MiniGrid-GoToDoor-8x8-v0@s32": {
+      "split": "train",
+      "n": 34,
+      "frac_interact": 0.1471,
+      "frac_effective": 0.0882,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7588,
+        "pickup_only": 0.7588,
+        "dense_gap_noop": 0.0412
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7284,
+        "pickup_only": 0.7284,
+        "dense_gap_noop": 0.0716
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6833,
+        "pickup_only": 0.6833,
+        "dense_gap_noop": 0.1167
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7246,
+        "pickup_only": 0.7246,
+        "dense_gap_noop": 0.0754
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7,
+        "pickup_only": 0.7,
+        "dense_gap_noop": 0.1
+      }
+    },
+    "minigrid:MiniGrid-GoToObject-6x6-N2-v0@s0": {
+      "split": "train",
+      "n": 49,
+      "frac_interact": 0.2449,
+      "frac_effective": 0.102,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7503,
+        "pickup_only": 0.781,
+        "dense_gap_noop": 0.0497
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7166,
+        "pickup_only": 0.7757,
+        "dense_gap_noop": 0.0834
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6667,
+        "pickup_only": 0.7667,
+        "dense_gap_noop": 0.1333
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6691,
+        "pickup_only": 0.7357,
+        "dense_gap_noop": 0.1309
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.625,
+        "pickup_only": 0.7125,
+        "dense_gap_noop": 0.175
+      }
+    },
+    "minigrid:MiniGrid-GoToObject-6x6-N2-v0@s16": {
+      "split": "train",
+      "n": 54,
+      "frac_interact": 0.2037,
+      "frac_effective": 0.1111,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7444,
+        "pickup_only": 0.7815,
+        "dense_gap_noop": 0.0556
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7132,
+        "pickup_only": 0.7616,
+        "dense_gap_noop": 0.0868
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6667,
+        "pickup_only": 0.7333,
+        "dense_gap_noop": 0.1333
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6926,
+        "pickup_only": 0.7475,
+        "dense_gap_noop": 0.1074
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.66,
+        "pickup_only": 0.73,
+        "dense_gap_noop": 0.14
+      }
+    },
+    "minigrid:MiniGrid-GoToObject-6x6-N2-v0@s32": {
+      "split": "train",
+      "n": 50,
+      "frac_interact": 0.16,
+      "frac_effective": 0.12,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7407,
+        "pickup_only": 0.7707,
+        "dense_gap_noop": 0.0593
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.6649,
+        "pickup_only": 0.713,
+        "dense_gap_noop": 0.1351
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.5583,
+        "pickup_only": 0.6333,
+        "dense_gap_noop": 0.2417
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6258,
+        "pickup_only": 0.6853,
+        "dense_gap_noop": 0.1742
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.5667,
+        "pickup_only": 0.6444,
+        "dense_gap_noop": 0.2333
+      }
+    },
+    "minigrid:MiniGrid-KeyCorridorS3R1-v0@s0": {
+      "split": "train",
+      "n": 609,
+      "frac_interact": 0.289,
+      "frac_effective": 0.1281,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7374,
+        "pickup_only": 0.7604,
+        "dense_gap_noop": 0.0626
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7096,
+        "pickup_only": 0.7436,
+        "dense_gap_noop": 0.0904
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6664,
+        "pickup_only": 0.7174,
+        "dense_gap_noop": 0.1336
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.656,
+        "pickup_only": 0.7046,
+        "dense_gap_noop": 0.144
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-KeyCorridorS3R1-v0@s16": {
+      "split": "train",
+      "n": 605,
+      "frac_interact": 0.3256,
+      "frac_effective": 0.1372,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7334,
+        "pickup_only": 0.754,
+        "dense_gap_noop": 0.0666
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7095,
+        "pickup_only": 0.742,
+        "dense_gap_noop": 0.0905
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6712,
+        "pickup_only": 0.7212,
+        "dense_gap_noop": 0.1288
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6558,
+        "pickup_only": 0.704,
+        "dense_gap_noop": 0.1442
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-KeyCorridorS3R1-v0@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2922,
+      "frac_effective": 0.1047,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7494,
+        "pickup_only": 0.7635,
+        "dense_gap_noop": 0.0506
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7284,
+        "pickup_only": 0.749,
+        "dense_gap_noop": 0.0716
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6954,
+        "pickup_only": 0.7259,
+        "dense_gap_noop": 0.1046
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6578,
+        "pickup_only": 0.7052,
+        "dense_gap_noop": 0.1422
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-KeyCorridorS3R2-v0@s0": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2547,
+      "frac_effective": 0.0797,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7625,
+        "pickup_only": 0.7656,
+        "dense_gap_noop": 0.0375
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7511,
+        "pickup_only": 0.7583,
+        "dense_gap_noop": 0.0489
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7319,
+        "pickup_only": 0.7448,
+        "dense_gap_noop": 0.0681
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6599,
+        "pickup_only": 0.7058,
+        "dense_gap_noop": 0.1401
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-KeyCorridorS3R2-v0@s16": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2578,
+      "frac_effective": 0.1031,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7512,
+        "pickup_only": 0.7574,
+        "dense_gap_noop": 0.0488
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7342,
+        "pickup_only": 0.7471,
+        "dense_gap_noop": 0.0658
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7064,
+        "pickup_only": 0.7286,
+        "dense_gap_noop": 0.0936
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6586,
+        "pickup_only": 0.7049,
+        "dense_gap_noop": 0.1414
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-KeyCorridorS3R2-v0@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2109,
+      "frac_effective": 0.1,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7525,
+        "pickup_only": 0.7595,
+        "dense_gap_noop": 0.0475
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7241,
+        "pickup_only": 0.7377,
+        "dense_gap_noop": 0.0759
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6811,
+        "pickup_only": 0.7042,
+        "dense_gap_noop": 0.1189
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6586,
+        "pickup_only": 0.705,
+        "dense_gap_noop": 0.1414
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-KeyCorridorS4R3-v0@s0": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2,
+      "frac_effective": 0.0766,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.764,
+        "pickup_only": 0.7664,
+        "dense_gap_noop": 0.036
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7473,
+        "pickup_only": 0.7526,
+        "dense_gap_noop": 0.0527
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7212,
+        "pickup_only": 0.7306,
+        "dense_gap_noop": 0.0788
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6601,
+        "pickup_only": 0.7058,
+        "dense_gap_noop": 0.1399
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-KeyCorridorS4R3-v0@s16": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.1703,
+      "frac_effective": 0.0609,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7716,
+        "pickup_only": 0.7716,
+        "dense_gap_noop": 0.0284
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7568,
+        "pickup_only": 0.7568,
+        "dense_gap_noop": 0.0432
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7339,
+        "pickup_only": 0.7339,
+        "dense_gap_noop": 0.0661
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7417,
+        "pickup_only": 0.7417,
+        "dense_gap_noop": 0.0583
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7222,
+        "pickup_only": 0.7222,
+        "dense_gap_noop": 0.0778
+      }
+    },
+    "minigrid:MiniGrid-KeyCorridorS4R3-v0@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.1672,
+      "frac_effective": 0.0563,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7735,
+        "pickup_only": 0.7751,
+        "dense_gap_noop": 0.0265
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7539,
+        "pickup_only": 0.7579,
+        "dense_gap_noop": 0.0461
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7248,
+        "pickup_only": 0.7322,
+        "dense_gap_noop": 0.0752
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.661,
+        "pickup_only": 0.7067,
+        "dense_gap_noop": 0.139
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-KeyCorridorS5R3-v0@s0": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.1938,
+      "frac_effective": 0.0672,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7685,
+        "pickup_only": 0.7693,
+        "dense_gap_noop": 0.0315
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7551,
+        "pickup_only": 0.7575,
+        "dense_gap_noop": 0.0449
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7338,
+        "pickup_only": 0.7383,
+        "dense_gap_noop": 0.0662
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6606,
+        "pickup_only": 0.7061,
+        "dense_gap_noop": 0.1394
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-KeyCorridorS5R3-v0@s16": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.1641,
+      "frac_effective": 0.0406,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.781,
+        "pickup_only": 0.781,
+        "dense_gap_noop": 0.019
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7673,
+        "pickup_only": 0.7673,
+        "dense_gap_noop": 0.0327
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7469,
+        "pickup_only": 0.7469,
+        "dense_gap_noop": 0.0531
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7426,
+        "pickup_only": 0.7426,
+        "dense_gap_noop": 0.0574
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7222,
+        "pickup_only": 0.7222,
+        "dense_gap_noop": 0.0778
+      }
+    },
+    "minigrid:MiniGrid-KeyCorridorS5R3-v0@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.1547,
+      "frac_effective": 0.0437,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7796,
+        "pickup_only": 0.7796,
+        "dense_gap_noop": 0.0204
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7662,
+        "pickup_only": 0.7662,
+        "dense_gap_noop": 0.0338
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7462,
+        "pickup_only": 0.7462,
+        "dense_gap_noop": 0.0538
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7425,
+        "pickup_only": 0.7425,
+        "dense_gap_noop": 0.0575
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7222,
+        "pickup_only": 0.7222,
+        "dense_gap_noop": 0.0778
+      }
+    },
+    "minigrid:MiniGrid-LockedRoom-v0@s0": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.1422,
+      "frac_effective": 0.0391,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7818,
+        "pickup_only": 0.7818,
+        "dense_gap_noop": 0.0182
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7681,
+        "pickup_only": 0.7681,
+        "dense_gap_noop": 0.0319
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7479,
+        "pickup_only": 0.7479,
+        "dense_gap_noop": 0.0521
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7427,
+        "pickup_only": 0.7427,
+        "dense_gap_noop": 0.0573
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7222,
+        "pickup_only": 0.7222,
+        "dense_gap_noop": 0.0778
+      }
+    },
+    "minigrid:MiniGrid-LockedRoom-v0@s16": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.1578,
+      "frac_effective": 0.0453,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7789,
+        "pickup_only": 0.7789,
+        "dense_gap_noop": 0.0211
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7646,
+        "pickup_only": 0.7646,
+        "dense_gap_noop": 0.0354
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7431,
+        "pickup_only": 0.7431,
+        "dense_gap_noop": 0.0569
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7424,
+        "pickup_only": 0.7424,
+        "dense_gap_noop": 0.0576
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7222,
+        "pickup_only": 0.7222,
+        "dense_gap_noop": 0.0778
+      }
+    },
+    "minigrid:MiniGrid-LockedRoom-v0@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.1703,
+      "frac_effective": 0.0547,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7743,
+        "pickup_only": 0.7758,
+        "dense_gap_noop": 0.0257
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7553,
+        "pickup_only": 0.7593,
+        "dense_gap_noop": 0.0447
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7272,
+        "pickup_only": 0.7346,
+        "dense_gap_noop": 0.0728
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6611,
+        "pickup_only": 0.7067,
+        "dense_gap_noop": 0.1389
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-MultiRoom-N4-S5-v1@s0": {
+      "split": "train",
+      "n": 592,
+      "frac_interact": 0.2348,
+      "frac_effective": 0.1064,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7503,
+        "pickup_only": 0.7503,
+        "dense_gap_noop": 0.0497
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7389,
+        "pickup_only": 0.7389,
+        "dense_gap_noop": 0.0611
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7182,
+        "pickup_only": 0.7182,
+        "dense_gap_noop": 0.0818
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7397,
+        "pickup_only": 0.7397,
+        "dense_gap_noop": 0.0603
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7222,
+        "pickup_only": 0.7222,
+        "dense_gap_noop": 0.0778
+      }
+    },
+    "minigrid:MiniGrid-MultiRoom-N4-S5-v1@s16": {
+      "split": "train",
+      "n": 569,
+      "frac_interact": 0.2267,
+      "frac_effective": 0.0738,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7656,
+        "pickup_only": 0.7656,
+        "dense_gap_noop": 0.0344
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7566,
+        "pickup_only": 0.7566,
+        "dense_gap_noop": 0.0434
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7408,
+        "pickup_only": 0.7408,
+        "dense_gap_noop": 0.0592
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7412,
+        "pickup_only": 0.7412,
+        "dense_gap_noop": 0.0588
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7222,
+        "pickup_only": 0.7222,
+        "dense_gap_noop": 0.0778
+      }
+    },
+    "minigrid:MiniGrid-MultiRoom-N4-S5-v1@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2156,
+      "frac_effective": 0.0844,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7606,
+        "pickup_only": 0.7606,
+        "dense_gap_noop": 0.0394
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7485,
+        "pickup_only": 0.7485,
+        "dense_gap_noop": 0.0515
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.728,
+        "pickup_only": 0.728,
+        "dense_gap_noop": 0.072
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7407,
+        "pickup_only": 0.7407,
+        "dense_gap_noop": 0.0593
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7222,
+        "pickup_only": 0.7222,
+        "dense_gap_noop": 0.0778
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-1Dl-v0@s0": {
+      "split": "train",
+      "n": 578,
+      "frac_interact": 0.2353,
+      "frac_effective": 0.1038,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7488,
+        "pickup_only": 0.7721,
+        "dense_gap_noop": 0.0512
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7171,
+        "pickup_only": 0.7531,
+        "dense_gap_noop": 0.0829
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.67,
+        "pickup_only": 0.7251,
+        "dense_gap_noop": 0.13
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6572,
+        "pickup_only": 0.7057,
+        "dense_gap_noop": 0.1428
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-1Dl-v0@s16": {
+      "split": "train",
+      "n": 518,
+      "frac_interact": 0.2548,
+      "frac_effective": 0.112,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.745,
+        "pickup_only": 0.7682,
+        "dense_gap_noop": 0.055
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7128,
+        "pickup_only": 0.7486,
+        "dense_gap_noop": 0.0872
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6647,
+        "pickup_only": 0.7192,
+        "dense_gap_noop": 0.1353
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6569,
+        "pickup_only": 0.7054,
+        "dense_gap_noop": 0.1431
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-1Dl-v0@s32": {
+      "split": "train",
+      "n": 601,
+      "frac_interact": 0.2213,
+      "frac_effective": 0.0765,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7622,
+        "pickup_only": 0.7796,
+        "dense_gap_noop": 0.0378
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7337,
+        "pickup_only": 0.7614,
+        "dense_gap_noop": 0.0663
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6922,
+        "pickup_only": 0.7351,
+        "dense_gap_noop": 0.1078
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6588,
+        "pickup_only": 0.7066,
+        "dense_gap_noop": 0.1412
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-1Dlhb-v0@s0": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.3125,
+      "frac_effective": 0.1187,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7409,
+        "pickup_only": 0.7691,
+        "dense_gap_noop": 0.0591
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7195,
+        "pickup_only": 0.7566,
+        "dense_gap_noop": 0.0805
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6856,
+        "pickup_only": 0.7371,
+        "dense_gap_noop": 0.1144
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6559,
+        "pickup_only": 0.7051,
+        "dense_gap_noop": 0.1441
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-1Dlhb-v0@s16": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2453,
+      "frac_effective": 0.1141,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7434,
+        "pickup_only": 0.7707,
+        "dense_gap_noop": 0.0566
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7103,
+        "pickup_only": 0.7521,
+        "dense_gap_noop": 0.0897
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.661,
+        "pickup_only": 0.7246,
+        "dense_gap_noop": 0.139
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6563,
+        "pickup_only": 0.7054,
+        "dense_gap_noop": 0.1437
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-1Dlhb-v0@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2687,
+      "frac_effective": 0.0984,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7512,
+        "pickup_only": 0.7739,
+        "dense_gap_noop": 0.0488
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7289,
+        "pickup_only": 0.7604,
+        "dense_gap_noop": 0.0711
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6946,
+        "pickup_only": 0.7399,
+        "dense_gap_noop": 0.1054
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6574,
+        "pickup_only": 0.7059,
+        "dense_gap_noop": 0.1426
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-1Q-v0@s0": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2703,
+      "frac_effective": 0.0844,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7588,
+        "pickup_only": 0.7736,
+        "dense_gap_noop": 0.0412
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.738,
+        "pickup_only": 0.7602,
+        "dense_gap_noop": 0.062
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7063,
+        "pickup_only": 0.7397,
+        "dense_gap_noop": 0.0937
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6587,
+        "pickup_only": 0.7061,
+        "dense_gap_noop": 0.1413
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-1Q-v0@s16": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2625,
+      "frac_effective": 0.0797,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7611,
+        "pickup_only": 0.7759,
+        "dense_gap_noop": 0.0389
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7404,
+        "pickup_only": 0.7612,
+        "dense_gap_noop": 0.0596
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7091,
+        "pickup_only": 0.7392,
+        "dense_gap_noop": 0.0909
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6589,
+        "pickup_only": 0.7064,
+        "dense_gap_noop": 0.1411
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-1Q-v0@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2391,
+      "frac_effective": 0.0859,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7581,
+        "pickup_only": 0.7721,
+        "dense_gap_noop": 0.0419
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7315,
+        "pickup_only": 0.7548,
+        "dense_gap_noop": 0.0685
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6921,
+        "pickup_only": 0.7288,
+        "dense_gap_noop": 0.1079
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6586,
+        "pickup_only": 0.7059,
+        "dense_gap_noop": 0.1414
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-1Q-v1@s0": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2812,
+      "frac_effective": 0.0891,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7565,
+        "pickup_only": 0.7721,
+        "dense_gap_noop": 0.0435
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7362,
+        "pickup_only": 0.7585,
+        "dense_gap_noop": 0.0638
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7048,
+        "pickup_only": 0.7376,
+        "dense_gap_noop": 0.0952
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6584,
+        "pickup_only": 0.7059,
+        "dense_gap_noop": 0.1416
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-1Q-v1@s16": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2625,
+      "frac_effective": 0.0797,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7611,
+        "pickup_only": 0.7759,
+        "dense_gap_noop": 0.0389
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7404,
+        "pickup_only": 0.7612,
+        "dense_gap_noop": 0.0596
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7091,
+        "pickup_only": 0.7392,
+        "dense_gap_noop": 0.0909
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6589,
+        "pickup_only": 0.7064,
+        "dense_gap_noop": 0.1411
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-1Q-v1@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2391,
+      "frac_effective": 0.0859,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7581,
+        "pickup_only": 0.7721,
+        "dense_gap_noop": 0.0419
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7315,
+        "pickup_only": 0.7548,
+        "dense_gap_noop": 0.0685
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6921,
+        "pickup_only": 0.7288,
+        "dense_gap_noop": 0.1079
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6586,
+        "pickup_only": 0.7059,
+        "dense_gap_noop": 0.1414
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-2Dlh-v0@s0": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2328,
+      "frac_effective": 0.0844,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7585,
+        "pickup_only": 0.7757,
+        "dense_gap_noop": 0.0415
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7286,
+        "pickup_only": 0.7583,
+        "dense_gap_noop": 0.0714
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6849,
+        "pickup_only": 0.7327,
+        "dense_gap_noop": 0.1151
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6585,
+        "pickup_only": 0.7062,
+        "dense_gap_noop": 0.1415
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-2Dlh-v0@s16": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2266,
+      "frac_effective": 0.0828,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7595,
+        "pickup_only": 0.7744,
+        "dense_gap_noop": 0.0405
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7312,
+        "pickup_only": 0.7554,
+        "dense_gap_noop": 0.0688
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6896,
+        "pickup_only": 0.7276,
+        "dense_gap_noop": 0.1104
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6587,
+        "pickup_only": 0.7062,
+        "dense_gap_noop": 0.1413
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-2Dlh-v0@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.225,
+      "frac_effective": 0.0641,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7686,
+        "pickup_only": 0.7804,
+        "dense_gap_noop": 0.0314
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7449,
+        "pickup_only": 0.7652,
+        "dense_gap_noop": 0.0551
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7103,
+        "pickup_only": 0.7429,
+        "dense_gap_noop": 0.0897
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6598,
+        "pickup_only": 0.7068,
+        "dense_gap_noop": 0.1402
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-2Dlhb-v1@s0": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2281,
+      "frac_effective": 0.0922,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7545,
+        "pickup_only": 0.7748,
+        "dense_gap_noop": 0.0455
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7242,
+        "pickup_only": 0.7583,
+        "dense_gap_noop": 0.0758
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6795,
+        "pickup_only": 0.7337,
+        "dense_gap_noop": 0.1205
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6579,
+        "pickup_only": 0.7061,
+        "dense_gap_noop": 0.1421
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-2Dlhb-v1@s16": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.25,
+      "frac_effective": 0.1016,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7497,
+        "pickup_only": 0.7723,
+        "dense_gap_noop": 0.0503
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7226,
+        "pickup_only": 0.7551,
+        "dense_gap_noop": 0.0774
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.682,
+        "pickup_only": 0.7295,
+        "dense_gap_noop": 0.118
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6572,
+        "pickup_only": 0.7057,
+        "dense_gap_noop": 0.1428
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-2Dlhb-v1@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2219,
+      "frac_effective": 0.0844,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7585,
+        "pickup_only": 0.7765,
+        "dense_gap_noop": 0.0415
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7296,
+        "pickup_only": 0.7585,
+        "dense_gap_noop": 0.0704
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6871,
+        "pickup_only": 0.7322,
+        "dense_gap_noop": 0.1129
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6585,
+        "pickup_only": 0.7063,
+        "dense_gap_noop": 0.1415
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-Full-v0@s0": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2313,
+      "frac_effective": 0.075,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7639,
+        "pickup_only": 0.7733,
+        "dense_gap_noop": 0.0361
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7399,
+        "pickup_only": 0.7575,
+        "dense_gap_noop": 0.0601
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7043,
+        "pickup_only": 0.7336,
+        "dense_gap_noop": 0.0957
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6596,
+        "pickup_only": 0.7063,
+        "dense_gap_noop": 0.1404
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-Full-v0@s16": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2578,
+      "frac_effective": 0.0859,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7583,
+        "pickup_only": 0.7708,
+        "dense_gap_noop": 0.0417
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7357,
+        "pickup_only": 0.7553,
+        "dense_gap_noop": 0.0643
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7015,
+        "pickup_only": 0.7317,
+        "dense_gap_noop": 0.0985
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6588,
+        "pickup_only": 0.7059,
+        "dense_gap_noop": 0.1412
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-ObstructedMaze-Full-v0@s32": {
+      "split": "train",
+      "n": 640,
+      "frac_interact": 0.2406,
+      "frac_effective": 0.0656,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7689,
+        "pickup_only": 0.7743,
+        "dense_gap_noop": 0.0311
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7524,
+        "pickup_only": 0.7632,
+        "dense_gap_noop": 0.0476
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7271,
+        "pickup_only": 0.7455,
+        "dense_gap_noop": 0.0729
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6604,
+        "pickup_only": 0.7066,
+        "dense_gap_noop": 0.1396
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-PutNear-8x8-N3-v0@s0": {
+      "split": "train",
+      "n": 104,
+      "frac_interact": 0.1635,
+      "frac_effective": 0.0962,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7526,
+        "pickup_only": 0.791,
+        "dense_gap_noop": 0.0474
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7148,
+        "pickup_only": 0.7782,
+        "dense_gap_noop": 0.0852
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.66,
+        "pickup_only": 0.76,
+        "dense_gap_noop": 0.14
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.669,
+        "pickup_only": 0.7366,
+        "dense_gap_noop": 0.131
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.625,
+        "pickup_only": 0.7125,
+        "dense_gap_noop": 0.175
+      }
+    },
+    "minigrid:MiniGrid-PutNear-8x8-N3-v0@s16": {
+      "split": "train",
+      "n": 136,
+      "frac_interact": 0.1765,
+      "frac_effective": 0.0956,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7522,
+        "pickup_only": 0.7816,
+        "dense_gap_noop": 0.0478
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7188,
+        "pickup_only": 0.7688,
+        "dense_gap_noop": 0.0812
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.67,
+        "pickup_only": 0.75,
+        "dense_gap_noop": 0.13
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6936,
+        "pickup_only": 0.7475,
+        "dense_gap_noop": 0.1064
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.66,
+        "pickup_only": 0.73,
+        "dense_gap_noop": 0.14
+      }
+    },
+    "minigrid:MiniGrid-PutNear-8x8-N3-v0@s32": {
+      "split": "train",
+      "n": 74,
+      "frac_interact": 0.1892,
+      "frac_effective": 0.1081,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7459,
+        "pickup_only": 1.0,
+        "dense_gap_noop": 0.0541
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7283,
+        "pickup_only": 1.0,
+        "dense_gap_noop": 0.0717
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7,
+        "pickup_only": 1.0,
+        "dense_gap_noop": 0.1
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7214,
+        "pickup_only": 1.0,
+        "dense_gap_noop": 0.0786
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7,
+        "pickup_only": 1.0,
+        "dense_gap_noop": 0.1
+      }
+    },
+    "minigrid:MiniGrid-Unlock-v0@s0": {
+      "split": "train",
+      "n": 286,
+      "frac_interact": 0.2692,
+      "frac_effective": 0.0979,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.752,
+        "pickup_only": 0.7765,
+        "dense_gap_noop": 0.048
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7261,
+        "pickup_only": 0.7614,
+        "dense_gap_noop": 0.0739
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6871,
+        "pickup_only": 0.739,
+        "dense_gap_noop": 0.1129
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6577,
+        "pickup_only": 0.7064,
+        "dense_gap_noop": 0.1423
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-Unlock-v0@s16": {
+      "split": "train",
+      "n": 230,
+      "frac_interact": 0.2304,
+      "frac_effective": 0.113,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7446,
+        "pickup_only": 0.7729,
+        "dense_gap_noop": 0.0554
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7083,
+        "pickup_only": 0.7499,
+        "dense_gap_noop": 0.0917
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6545,
+        "pickup_only": 0.7165,
+        "dense_gap_noop": 0.1455
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6569,
+        "pickup_only": 0.7061,
+        "dense_gap_noop": 0.1431
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-Unlock-v0@s32": {
+      "split": "train",
+      "n": 350,
+      "frac_interact": 0.26,
+      "frac_effective": 0.0857,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7579,
+        "pickup_only": 0.7793,
+        "dense_gap_noop": 0.0421
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7312,
+        "pickup_only": 0.7605,
+        "dense_gap_noop": 0.0688
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6917,
+        "pickup_only": 0.7333,
+        "dense_gap_noop": 0.1083
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6584,
+        "pickup_only": 0.7067,
+        "dense_gap_noop": 0.1416
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-UnlockPickup-v0@s0": {
+      "split": "dev14",
+      "n": 568,
+      "frac_interact": 0.2764,
+      "frac_effective": 0.1461,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7289,
+        "pickup_only": 0.7526,
+        "dense_gap_noop": 0.0711
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.6937,
+        "pickup_only": 0.7295,
+        "dense_gap_noop": 0.1063
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6399,
+        "pickup_only": 0.6939,
+        "dense_gap_noop": 0.1601
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6552,
+        "pickup_only": 0.7038,
+        "dense_gap_noop": 0.1448
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    },
+    "minigrid:MiniGrid-Fetch-6x6-N2-v0@s0": {
+      "split": "dev14",
+      "n": 55,
+      "frac_interact": 0.3091,
+      "frac_effective": 0.1455,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7273,
+        "pickup_only": 1.0,
+        "dense_gap_noop": 0.0727
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7269,
+        "pickup_only": 1.0,
+        "dense_gap_noop": 0.0731
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.72,
+        "pickup_only": 1.0,
+        "dense_gap_noop": 0.08
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7278,
+        "pickup_only": 1.0,
+        "dense_gap_noop": 0.0722
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7125,
+        "pickup_only": 1.0,
+        "dense_gap_noop": 0.0875
+      }
+    },
+    "minigrid:MiniGrid-RedBlueDoors-6x6-v0@s0": {
+      "split": "dev14",
+      "n": 120,
+      "frac_interact": 0.25,
+      "frac_effective": 0.1417,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7339,
+        "pickup_only": 0.7339,
+        "dense_gap_noop": 0.0661
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.727,
+        "pickup_only": 0.727,
+        "dense_gap_noop": 0.073
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7105,
+        "pickup_only": 0.7105,
+        "dense_gap_noop": 0.0895
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7381,
+        "pickup_only": 0.7381,
+        "dense_gap_noop": 0.0619
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7222,
+        "pickup_only": 0.7222,
+        "dense_gap_noop": 0.0778
+      }
+    },
+    "minigrid:MiniGrid-PutNear-6x6-N2-v0@s0": {
+      "split": "dev14",
+      "n": 83,
+      "frac_interact": 0.1928,
+      "frac_effective": 0.1325,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7337,
+        "pickup_only": 0.7819,
+        "dense_gap_noop": 0.0663
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7047,
+        "pickup_only": 0.7646,
+        "dense_gap_noop": 0.0953
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.66,
+        "pickup_only": 0.74,
+        "dense_gap_noop": 0.14
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6801,
+        "pickup_only": 0.742,
+        "dense_gap_noop": 0.1199
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6444,
+        "pickup_only": 0.7222,
+        "dense_gap_noop": 0.1556
+      }
+    },
+    "minigrid:BabyAI-OpenDoorsOrderN2-v0@s0": {
+      "split": "dev14",
+      "n": 231,
+      "frac_interact": 0.1861,
+      "frac_effective": 0.0823,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7616,
+        "pickup_only": 0.7616,
+        "dense_gap_noop": 0.0384
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7486,
+        "pickup_only": 0.7486,
+        "dense_gap_noop": 0.0514
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.7269,
+        "pickup_only": 0.7269,
+        "dense_gap_noop": 0.0731
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.7408,
+        "pickup_only": 0.7408,
+        "dense_gap_noop": 0.0592
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.7222,
+        "pickup_only": 0.7222,
+        "dense_gap_noop": 0.0778
+      }
+    },
+    "minigrid:BabyAI-GoToLocal-v0@s0": {
+      "split": "dev14",
+      "n": 157,
+      "frac_interact": 0.1911,
+      "frac_effective": 0.0892,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7558,
+        "pickup_only": 0.7781,
+        "dense_gap_noop": 0.0442
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.719,
+        "pickup_only": 0.7582,
+        "dense_gap_noop": 0.081
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6659,
+        "pickup_only": 0.7295,
+        "dense_gap_noop": 0.1341
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6443,
+        "pickup_only": 0.6973,
+        "dense_gap_noop": 0.1557
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.59,
+        "pickup_only": 0.66,
+        "dense_gap_noop": 0.21
+      }
+    },
+    "minigrid:BabyAI-PickupLoc-v0@s0": {
+      "split": "dev14",
+      "n": 368,
+      "frac_interact": 0.1902,
+      "frac_effective": 0.0734,
+      "uniform": {
+        "exact": 1.0,
+        "noop": 0.7634,
+        "pickup_only": 0.7851,
+        "dense_gap_noop": 0.0366
+      },
+      "macro": {
+        "exact": 1.0,
+        "noop": 0.7365,
+        "pickup_only": 0.7709,
+        "dense_gap_noop": 0.0635
+      },
+      "macro_only": {
+        "exact": 1.0,
+        "noop": 0.6973,
+        "pickup_only": 0.7506,
+        "dense_gap_noop": 0.1027
+      },
+      "effect_field": {
+        "exact": 1.0,
+        "noop": 0.6588,
+        "pickup_only": 0.7072,
+        "dense_gap_noop": 0.1412
+      },
+      "effect": {
+        "exact": 1.0,
+        "noop": 0.6091,
+        "pickup_only": 0.6727,
+        "dense_gap_noop": 0.1909
+      }
+    }
+  }
+}

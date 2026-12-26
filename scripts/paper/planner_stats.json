@@ -1,0 +1,118 @@
+{
+  "default": {
+    "val": {
+      "n_env": 14,
+      "sft": 24.3,
+      "codewm_s0": 51.4,
+      "codewm_s1": 58.6,
+      "codewm_s2": 41.4,
+      "codewm": 50.5,
+      "codewm-sft": {
+        "mean": 26.2,
+        "ci": [
+          6.7,
+          48.1
+        ]
+      }
+    },
+    "t20": {
+      "n_env": 20,
+      "sft": 38.5,
+      "codewm_s0": 45.0,
+      "codewm_s1": 35.0,
+      "codewm_s2": 46.5,
+      "codewm": 42.2,
+      "minigrid_n": 15,
+      "minigrid_sft": 46.7,
+      "minigrid_codewm": 46.7,
+      "arcade_n": 4,
+      "arcade_sft": 17.5,
+      "arcade_codewm": 35.8,
+      "sft_sd_eval_seeds": 6.3,
+      "codewm_s0_sd_eval_seeds": 7.1,
+      "codewm_s1_sd_eval_seeds": 9.1,
+      "codewm_s2_sd_eval_seeds": 4.7,
+      "codewm_sd_pooled": 8.7,
+      "codewm-sft": {
+        "mean": 3.7,
+        "ci": [
+          -13.2,
+          20.8
+        ]
+      }
+    },
+    "all34": {
+      "n_env": 34,
+      "sft": 32.6,
+      "codewm_s0": 47.6,
+      "codewm_s1": 44.7,
+      "codewm_s2": 44.4,
+      "codewm": 45.6,
+      "codewm-sft": {
+        "mean": 12.9,
+        "ci": [
+          -0.3,
+          26.6
+        ]
+      }
+    }
+  },
+  "revised": {
+    "val": {
+      "n_env": 14,
+      "sft": 25.7,
+      "codewm_s0": 50.7,
+      "codewm_s1": 55.0,
+      "codewm_s2": 51.4,
+      "codewm": 52.4,
+      "codewm-sft": {
+        "mean": 26.7,
+        "ci": [
+          6.9,
+          48.8
+        ]
+      }
+    },
+    "t20": {
+      "n_env": 20,
+      "sft": 34.5,
+      "codewm_s0": 45.5,
+      "codewm_s1": 34.0,
+      "codewm_s2": 46.5,
+      "codewm": 42.0,
+      "minigrid_n": 15,
+      "minigrid_sft": 41.3,
+      "minigrid_codewm": 46.0,
+      "arcade_n": 4,
+      "arcade_sft": 17.5,
+      "arcade_codewm": 37.5,
+      "sft_sd_eval_seeds": 6.0,
+      "codewm_s0_sd_eval_seeds": 4.4,
+      "codewm_s1_sd_eval_seeds": 7.0,
+      "codewm_s2_sd_eval_seeds": 4.1,
+      "codewm_sd_pooled": 7.7,
+      "codewm-sft": {
+        "mean": 7.5,
+        "ci": [
+          -8.0,
+          24.0
+        ]
+      }
+    },
+    "all34": {
+      "n_env": 34,
+      "sft": 30.9,
+      "codewm_s0": 47.6,
+      "codewm_s1": 42.6,
+      "codewm_s2": 48.5,
+      "codewm": 46.3,
+      "codewm-sft": {
+        "mean": 15.4,
+        "ci": [
+          2.7,
+          28.6
+        ]
+      }
+    }
+  }
+}

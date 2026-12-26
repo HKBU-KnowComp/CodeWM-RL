@@ -1,0 +1,219 @@
+{
+  "envs": {
+    "minigrid:BabyAI-GoToRedBallGrey-v0": {
+      "sft": 0.4,
+      "codewm_rl": 0.4333,
+      "stream_control": 0.4333,
+      "plannability": 0.3333,
+      "zs_opus55_effect_prec_opt": 1.0,
+      "zs_gem31pro_effect_prec_opt": 1.0,
+      "zs_gptoss120b_effect_prec_opt": 1.0,
+      "zs_opus55_mean": 1.0,
+      "zs_gem31pro_mean": 1.0,
+      "zs_gptoss120b_mean": 1.0
+    },
+    "minigrid:BabyAI-GoToLocalS6N4-v0": {
+      "sft": 0.7,
+      "codewm_rl": 0.8333,
+      "stream_control": 0.6667,
+      "plannability": 0.7667,
+      "zs_opus55_effect_prec_opt": 1.0,
+      "zs_gem31pro_effect_prec_opt": 1.0,
+      "zs_gptoss120b_effect_prec_opt": 1.0,
+      "zs_opus55_mean": 1.0,
+      "zs_gem31pro_mean": 1.0,
+      "zs_gptoss120b_mean": 1.0
+    },
+    "minigrid:BabyAI-GoToObjS6-v1": {
+      "sft": 1.0,
+      "codewm_rl": 0.5667,
+      "stream_control": 0.5333,
+      "plannability": 0.3667,
+      "zs_opus55_effect_prec_opt": 1.0,
+      "zs_gem31pro_effect_prec_opt": 1.0,
+      "zs_gptoss120b_effect_prec_opt": 1.0,
+      "zs_opus55_mean": 1.0,
+      "zs_gem31pro_mean": 1.0,
+      "zs_gptoss120b_mean": 1.0
+    },
+    "minigrid:BabyAI-PickupDist-v0": {
+      "sft": 0.2,
+      "codewm_rl": 0.5333,
+      "stream_control": 0.2333,
+      "plannability": 0.3667,
+      "zs_opus55_effect_prec_opt": 1.0,
+      "zs_gem31pro_effect_prec_opt": 1.0,
+      "zs_gptoss120b_effect_prec_opt": 0.6,
+      "zs_opus55_mean": 1.0,
+      "zs_gem31pro_mean": 1.0,
+      "zs_gptoss120b_mean": 1.0
+    },
+    "minigrid:BabyAI-OpenRedDoor-v0": {
+      "sft": 1.0,
+      "codewm_rl": 1.0,
+      "stream_control": 0.9667,
+      "plannability": 0.9667,
+      "zs_opus55_effect_prec_opt": 1.0,
+      "zs_gem31pro_effect_prec_opt": 1.0,
+      "zs_gptoss120b_effect_prec_opt": 1.0,
+      "zs_opus55_mean": 1.0,
+      "zs_gem31pro_mean": 1.0,
+      "zs_gptoss120b_mean": 1.0
+    },
+    "minigrid:BabyAI-OpenDoorColor-v0": {
+      "sft": 0.7,
+      "codewm_rl": 1.0,
+      "stream_control": 0.5667,
+      "plannability": 0.5,
+      "zs_opus55_effect_prec_opt": 1.0,
+      "zs_gem31pro_effect_prec_opt": 1.0,
+      "zs_gptoss120b_effect_prec_opt": 1.0,
+      "zs_opus55_mean": 1.0,
+      "zs_gem31pro_mean": 1.0,
+      "zs_gptoss120b_mean": 1.0
+    },
+    "minigrid:BabyAI-OpenTwoDoors-v0": {
+      "sft": 0.7,
+      "codewm_rl": 0.3667,
+      "stream_control": 0.6667,
+      "plannability": 0.5667,
+      "zs_opus55_effect_prec_opt": 1.0,
+      "zs_gem31pro_effect_prec_opt": 1.0,
+      "zs_gptoss120b_effect_prec_opt": 1.0,
+      "zs_opus55_mean": 1.0,
+      "zs_gem31pro_mean": 1.0,
+      "zs_gptoss120b_mean": 1.0
+    },
+    "minigrid:BabyAI-UnlockLocal-v0": {
+      "sft": 0.0,
+      "codewm_rl": 0.7,
+      "stream_control": 0.0,
+      "plannability": 0.3667,
+      "zs_opus55_effect_prec_opt": 0.9,
+      "zs_gem31pro_effect_prec_opt": 0.9,
+      "zs_gptoss120b_effect_prec_opt": 0.9,
+      "zs_opus55_mean": 0.9,
+      "zs_gem31pro_mean": 0.9,
+      "zs_gptoss120b_mean": 0.0
+    },
+    "minigrid:BabyAI-KeyInBox-v0": {
+      "sft": 0.0,
+      "codewm_rl": 0.0,
+      "stream_control": 0.0,
+      "plannability": 0.0333,
+      "zs_opus55_effect_prec_opt": 0.8,
+      "zs_gem31pro_effect_prec_opt": 0.8,
+      "zs_gptoss120b_effect_prec_opt": 0.9,
+      "zs_opus55_mean": 0.8,
+      "zs_gem31pro_mean": 0.8,
+      "zs_gptoss120b_mean": 0.0
+    }
+  },
+  "arms": {
+    "sft": {
+      "mean": 0.5222,
+      "diff_vs_sft": 0.0,
+      "diff_ci": [
+        0.0,
+        0.0
+      ],
+      "p_gt_sft": 0.0
+    },
+    "codewm_rl": {
+      "mean": 0.6037,
+      "diff_vs_sft": 0.0815,
+      "diff_ci": [
+        -0.1444,
+        0.3111
+      ],
+      "p_gt_sft": 0.7469,
+      "seeds": [
+        0.7333,
+        0.4222,
+        0.6556
+      ]
+    },
+    "stream_control": {
+      "mean": 0.4519,
+      "diff_vs_sft": -0.0704,
+      "diff_ci": [
+        -0.2,
+        0.037
+      ],
+      "p_gt_sft": 0.1114,
+      "seeds": [
+        0.5778,
+        0.5444,
+        0.2333
+      ]
+    },
+    "plannability": {
+      "mean": 0.4741,
+      "diff_vs_sft": -0.0481,
+      "diff_ci": [
+        -0.2444,
+        0.1296
+      ],
+      "p_gt_sft": 0.3074,
+      "seeds": [
+        0.5333,
+        0.3444,
+        0.5444
+      ]
+    },
+    "zs_opus55_effect_prec_opt": {
+      "mean": 0.9667,
+      "diff_vs_sft": 0.4444,
+      "diff_ci": [
+        0.2222,
+        0.6667
+      ],
+      "p_gt_sft": 1.0
+    },
+    "zs_gem31pro_effect_prec_opt": {
+      "mean": 0.9667,
+      "diff_vs_sft": 0.4444,
+      "diff_ci": [
+        0.2222,
+        0.6667
+      ],
+      "p_gt_sft": 1.0
+    },
+    "zs_gptoss120b_effect_prec_opt": {
+      "mean": 0.9333,
+      "diff_vs_sft": 0.4111,
+      "diff_ci": [
+        0.2,
+        0.6333
+      ],
+      "p_gt_sft": 1.0
+    },
+    "zs_opus55_mean": {
+      "mean": 0.9667,
+      "diff_vs_sft": 0.4444,
+      "diff_ci": [
+        0.2222,
+        0.6667
+      ],
+      "p_gt_sft": 1.0
+    },
+    "zs_gem31pro_mean": {
+      "mean": 0.9667,
+      "diff_vs_sft": 0.4444,
+      "diff_ci": [
+        0.2222,
+        0.6667
+      ],
+      "p_gt_sft": 1.0
+    },
+    "zs_gptoss120b_mean": {
+      "mean": 0.7778,
+      "diff_vs_sft": 0.2556,
+      "diff_ci": [
+        0.0778,
+        0.4556
+      ],
+      "p_gt_sft": 0.9991
+    }
+  }
+}

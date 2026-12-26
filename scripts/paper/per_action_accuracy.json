@@ -1,0 +1,374 @@
+{
+  "pysft3_dev14": {
+    "drop": {
+      "acc": 0.3631,
+      "n": 2520
+    },
+    "drop_noop": {
+      "acc": 0.9194,
+      "n": 5944
+    },
+    "nav": {
+      "acc": 0.7921,
+      "n": 99496
+    },
+    "pickup": {
+      "acc": 0.3086,
+      "n": 3720
+    },
+    "pickup_noop": {
+      "acc": 0.8993,
+      "n": 5492
+    },
+    "toggle": {
+      "acc": 0.7641,
+      "n": 2556
+    },
+    "toggle_noop": {
+      "acc": 0.3522,
+      "n": 988
+    },
+    "programs_effective_pickup_ge_0.5": "5/20"
+  },
+  "abl_uniform_s0_dev14": {
+    "drop": {
+      "acc": 0.0345,
+      "n": 2520
+    },
+    "drop_noop": {
+      "acc": 0.9462,
+      "n": 5944
+    },
+    "nav": {
+      "acc": 0.9847,
+      "n": 99496
+    },
+    "pickup": {
+      "acc": 0.1315,
+      "n": 3720
+    },
+    "pickup_noop": {
+      "acc": 0.9962,
+      "n": 5492
+    },
+    "toggle": {
+      "acc": 0.4761,
+      "n": 2556
+    },
+    "toggle_noop": {
+      "acc": 1.0,
+      "n": 988
+    },
+    "programs_effective_pickup_ge_0.5": "4/20"
+  },
+  "abl_uniform_s1_dev14": {
+    "drop": {
+      "acc": 0.0885,
+      "n": 2520
+    },
+    "drop_noop": {
+      "acc": 0.8272,
+      "n": 5944
+    },
+    "nav": {
+      "acc": 0.8105,
+      "n": 99496
+    },
+    "pickup": {
+      "acc": 0.1282,
+      "n": 3720
+    },
+    "pickup_noop": {
+      "acc": 0.8441,
+      "n": 5492
+    },
+    "toggle": {
+      "acc": 0.7465,
+      "n": 2556
+    },
+    "toggle_noop": {
+      "acc": 0.7925,
+      "n": 988
+    },
+    "programs_effective_pickup_ge_0.5": "3/20"
+  },
+  "abl_uniform_s2_dev14": {
+    "drop": {
+      "acc": 0.0032,
+      "n": 2520
+    },
+    "drop_noop": {
+      "acc": 0.9615,
+      "n": 5944
+    },
+    "nav": {
+      "acc": 0.9669,
+      "n": 99496
+    },
+    "pickup": {
+      "acc": 0.0323,
+      "n": 3720
+    },
+    "pickup_noop": {
+      "acc": 0.9609,
+      "n": 5492
+    },
+    "toggle": {
+      "acc": 0.4687,
+      "n": 2556
+    },
+    "toggle_noop": {
+      "acc": 0.5992,
+      "n": 988
+    },
+    "programs_effective_pickup_ge_0.5": "1/20"
+  },
+  "pygrpo3_dev14": {
+    "drop": {
+      "acc": 0.0976,
+      "n": 2520
+    },
+    "drop_noop": {
+      "acc": 0.9393,
+      "n": 5944
+    },
+    "nav": {
+      "acc": 0.9941,
+      "n": 99496
+    },
+    "pickup": {
+      "acc": 0.5051,
+      "n": 3720
+    },
+    "pickup_noop": {
+      "acc": 1.0,
+      "n": 5492
+    },
+    "toggle": {
+      "acc": 0.5172,
+      "n": 2556
+    },
+    "toggle_noop": {
+      "acc": 0.754,
+      "n": 988
+    },
+    "programs_effective_pickup_ge_0.5": "11/20"
+  },
+  "abl_macro_s1_dev14": {
+    "drop": {
+      "acc": 0.0115,
+      "n": 2520
+    },
+    "drop_noop": {
+      "acc": 0.7254,
+      "n": 5944
+    },
+    "nav": {
+      "acc": 0.7569,
+      "n": 99496
+    },
+    "pickup": {
+      "acc": 0.3081,
+      "n": 3720
+    },
+    "pickup_noop": {
+      "acc": 0.8787,
+      "n": 5492
+    },
+    "toggle": {
+      "acc": 0.2731,
+      "n": 2556
+    },
+    "toggle_noop": {
+      "acc": 0.9464,
+      "n": 988
+    },
+    "programs_effective_pickup_ge_0.5": "7/20"
+  },
+  "abl_macro_s2_dev14": {
+    "drop": {
+      "acc": 0.1429,
+      "n": 2520
+    },
+    "drop_noop": {
+      "acc": 0.9453,
+      "n": 5944
+    },
+    "nav": {
+      "acc": 0.9975,
+      "n": 99496
+    },
+    "pickup": {
+      "acc": 0.3309,
+      "n": 3720
+    },
+    "pickup_noop": {
+      "acc": 0.988,
+      "n": 5492
+    },
+    "toggle": {
+      "acc": 0.919,
+      "n": 2556
+    },
+    "toggle_noop": {
+      "acc": 0.3957,
+      "n": 988
+    },
+    "programs_effective_pickup_ge_0.5": "9/20"
+  },
+  "abl_macro_only_s0_dev14": {
+    "drop": {
+      "acc": 0.2488,
+      "n": 2520
+    },
+    "drop_noop": {
+      "acc": 0.8952,
+      "n": 5944
+    },
+    "nav": {
+      "acc": 0.8479,
+      "n": 99496
+    },
+    "pickup": {
+      "acc": 0.2823,
+      "n": 3720
+    },
+    "pickup_noop": {
+      "acc": 0.9122,
+      "n": 5492
+    },
+    "toggle": {
+      "acc": 0.2015,
+      "n": 2556
+    },
+    "toggle_noop": {
+      "acc": 0.999,
+      "n": 988
+    },
+    "programs_effective_pickup_ge_0.5": "6/20"
+  },
+  "abl_effect_field_s0_dev14": {
+    "drop": {
+      "acc": 0.0,
+      "n": 2520
+    },
+    "drop_noop": {
+      "acc": 0.8072,
+      "n": 5944
+    },
+    "nav": {
+      "acc": 0.7862,
+      "n": 99496
+    },
+    "pickup": {
+      "acc": 0.0323,
+      "n": 3720
+    },
+    "pickup_noop": {
+      "acc": 0.8188,
+      "n": 5492
+    },
+    "toggle": {
+      "acc": 0.0743,
+      "n": 2556
+    },
+    "toggle_noop": {
+      "acc": 0.9929,
+      "n": 988
+    },
+    "programs_effective_pickup_ge_0.5": "1/20"
+  },
+  "abl_effect_s0_dev14": {
+    "drop": {
+      "acc": 0.0583,
+      "n": 2520
+    },
+    "drop_noop": {
+      "acc": 1.0,
+      "n": 5944
+    },
+    "nav": {
+      "acc": 0.9932,
+      "n": 99496
+    },
+    "pickup": {
+      "acc": 0.9677,
+      "n": 3720
+    },
+    "pickup_noop": {
+      "acc": 0.971,
+      "n": 5492
+    },
+    "toggle": {
+      "acc": 0.9292,
+      "n": 2556
+    },
+    "toggle_noop": {
+      "acc": 0.1964,
+      "n": 988
+    },
+    "programs_effective_pickup_ge_0.5": "19/20"
+  },
+  "abl_effect_s1_dev14": {
+    "drop": {
+      "acc": 0.7079,
+      "n": 2520
+    },
+    "drop_noop": {
+      "acc": 0.998,
+      "n": 5944
+    },
+    "nav": {
+      "acc": 0.9825,
+      "n": 99496
+    },
+    "pickup": {
+      "acc": 0.9659,
+      "n": 3720
+    },
+    "pickup_noop": {
+      "acc": 0.9843,
+      "n": 5492
+    },
+    "toggle": {
+      "acc": 0.7187,
+      "n": 2556
+    },
+    "toggle_noop": {
+      "acc": 0.5982,
+      "n": 988
+    },
+    "programs_effective_pickup_ge_0.5": "19/20"
+  },
+  "abl_effect_s2_dev14": {
+    "drop": {
+      "acc": 0.0893,
+      "n": 2520
+    },
+    "drop_noop": {
+      "acc": 0.9505,
+      "n": 5944
+    },
+    "nav": {
+      "acc": 0.9213,
+      "n": 99496
+    },
+    "pickup": {
+      "acc": 0.5933,
+      "n": 3720
+    },
+    "pickup_noop": {
+      "acc": 0.9481,
+      "n": 5492
+    },
+    "toggle": {
+      "acc": 0.7484,
+      "n": 2556
+    },
+    "toggle_noop": {
+      "acc": 0.7966,
+      "n": 988
+    },
+    "programs_effective_pickup_ge_0.5": "11/20"
+  }
+}

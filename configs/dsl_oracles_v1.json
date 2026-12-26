@@ -1,0 +1,77 @@
+{
+  "_about": "Hand-written dsl-v1 programs for the coverage check. Training environments only (16-game train 7, MiniGrid coldstart navigation). Written from the reference code; they measure what the language can express, not what a writer finds.",
+  "game:pong": {
+    "next": {"px": "clamp(px + [-1, 0, 1][a], 0, ?)", "by": "by + 1"},
+    "reward": [{"if": "by_n >= ?", "then": "1.0 if px_n == bx else -1.0"}],
+    "done": "by_n >= ?"
+  },
+  "game:catch": {
+    "next": {"px": "clamp(px + [-1, 1][a], 0, ?)", "by": "by + 1"},
+    "reward": [{"if": "by_n >= ?", "then": "1.0 if abs(px_n - bx) <= 1 else -1.0"}],
+    "done": "by_n >= ?"
+  },
+  "game:snake": {
+    "next": {
+      "dir": "a",
+      "hx": "clamp(hx + [0, 1, 0, -1][dir_n], 0, ?)",
+      "hy": "clamp(hy + [-1, 0, 1, 0][dir_n], 0, ?)",
+      "fx": [{"if": "hx_n == fx and hy_n == fy", "then": "(fx + ?) % ?"}],
+      "fy": [{"if": "hx_n == fx and hy_n == fy", "then": "(fy + ?) % ?"}]
+    },
+    "reward": [{"if": "hx_n == fx and hy_n == fy", "then": "1.0"}],
+    "done": "False"
+  },
+  "game:spring": {
+    "next": {"v": {"fit": ["q", "v", "a"]}, "q": {"fit": ["v_n"]}},
+    "reward": "exp(-q_n * q_n)",
+    "done": "False"
+  },
+  "game:duffing": {
+    "next": {"v": {"fit": ["q", "q ** 3", "v", "a"]}, "q": {"fit": ["v_n"]}},
+    "reward": "exp(-q_n * q_n)",
+    "done": "False"
+  },
+  "game:swingup": {
+    "next": {"thd": {"fit": ["sin(th)", "thd", "a"]}, "th": {"fit": ["thd_n"]}},
+    "reward": "0.5 * (cos(th_n) + 1.0)",
+    "done": "False"
+  },
+  "game:cartpole": {
+    "let": {"den": "4 / 3 - 0.1 * cos(th) ** 2 / 1.1"},
+    "next": {
+      "thd": {"fit": ["sin(th) / den", "cos(th) * a / den", "cos(th) * thd * thd * sin(th) / den"]},
+      "th": {"fit": ["thd_n"]},
+      "xd": {"fit": ["a", "thd * thd * sin(th)", "(thd_n - thd) * cos(th)"]},
+      "x": {"fit": ["xd_n"]}
+    },
+    "reward": "0.5 * (cos(th) + 1.0)",
+    "done": "abs(x_n) > 2.4 or abs(th_n) > 0.21"
+  },
+  "_minigrid_nav": {
+    "let": {
+      "fx": "x + [1, 0, -1, 0][dir]",
+      "fy": "y + [0, 1, 0, -1][dir]",
+      "fc": "grid[fy][fx]"
+    },
+    "next": {
+      "dir": [{"if": "a == 0", "then": "(dir - 1) % 4"}, {"if": "a == 1", "then": "(dir + 1) % 4"}],
+      "x": [{"if": "a == 2 and fc in '.GLd'", "then": "fx"}],
+      "y": [{"if": "a == 2 and fc in '.GLd'", "then": "fy"}],
+      "step": "step + 1"
+    },
+    "reward": [{"if": "a == 2 and fc == 'G'", "then": "1 - 0.9 * (step_n / max_steps)"}],
+    "done": "(a == 2 and fc in 'GL') or step_n >= max_steps"
+  },
+  "_minigrid_nav_envs": [
+    "minigrid:MiniGrid-DistShift1-v0",
+    "minigrid:MiniGrid-DistShift2-v0",
+    "minigrid:MiniGrid-Empty-5x5-v0",
+    "minigrid:MiniGrid-Empty-6x6-v0",
+    "minigrid:MiniGrid-LavaCrossingS9N2-v0",
+    "minigrid:MiniGrid-LavaCrossingS9N3-v0",
+    "minigrid:MiniGrid-LavaGapS7-v0",
+    "minigrid:MiniGrid-SimpleCrossingS11N5-v0",
+    "minigrid:MiniGrid-SimpleCrossingS9N2-v0",
+    "minigrid:MiniGrid-SimpleCrossingS9N3-v0"
+  ]
+}
